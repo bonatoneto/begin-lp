@@ -67,7 +67,6 @@ export default function Features() {
                 <div className="flex">
                   <span>0{index}</span>
                   <p className="text-base md:w-2/3">{card.description}</p>
-
                 </div>
               )}
             </div>
