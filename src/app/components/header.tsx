@@ -2,13 +2,11 @@
 
 import Image from 'next/image';
 
-import { useState } from "react";
 import HamburgerMenu from "./hamburguerMenu";
 import GridContainer from "./grid";
 import { usePathname, useRouter } from 'next/navigation';
 
 export default function Header() {
-  // const [srcMenuIcon, setSrcMenuIcon] = useState("/assets/hamburgerMenu.svg");
   const { push } = useRouter();
   const pathname = usePathname();
 
@@ -24,7 +22,7 @@ export default function Header() {
   };
 
   return (
-    <header id="bg" className="bg-primary col-span-12 sticky top-0 left-0 w-full z-30">
+    <header id="bg" className="bg-primary col-span-12 sticky top-0 left-0 w-full z-50">
       <GridContainer>
         <div className="col-span-full flex items-center justify-between py-4">
           <Image src="/assets/header/logo.svg" alt="logo Cássia Zonato" width={87.324} height={56.06} onClick={() => smoothScroll('home')} />
@@ -37,7 +35,7 @@ export default function Header() {
             </ul>
           </nav>
             <a className='rounded-[62rem] bg-[#C0C971] py-2 px-6'>
-              <span className='text-[#252A61]'>COMPRAR AGORA</span>
+              <span className='text-[#252A61] font-black'>COMPRAR AGORA</span>
             </a>
           {/* <HamburgerMenu src={srcMenuIcon} /> */}
         </div>

@@ -3,7 +3,7 @@ import { Inter, Red_Hat_Display } from "next/font/google";
 import "./globals.css";
 import Header from "./components/header";
 
-const redHatDisplay = Red_Hat_Display({ subsets: ["latin"], weight: ["400", "700"] });
+const redHatDisplay = Red_Hat_Display({ subsets: ["latin"], weight: ["400", "500", "700", "900"] });
 
 export const metadata: Metadata = {
   title: "Begin",

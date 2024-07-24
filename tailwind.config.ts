@@ -22,6 +22,9 @@ const config: Config = {
         'custom-gradient': 'linear-gradient(180deg, #000 0%, #06434E 100%)',
         'contact-form': "url('/assets/contact-form/background.svg')"
       },
+      boxShadow: {
+        'custom-shadow': '0px 8px 12px 0px rgba(9, 30, 66, 0.15)',
+      }
     },
   },
   plugins: [],
