@@ -1,17 +1,15 @@
-// Hero.tsx
 import Image from 'next/image';
 import GridContainer from "../components/grid";
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative min-h-screen py-28 bg-primary">
+    <section id="hero" className="relative min-h-screen pt-28 mb-80 bg-primary">
       <Image
         src="/assets/hero/background.png"
         alt="Hero background"
         width={1440}
         height={700}
-        className="absolute -bottom-"
-
+        className="absolute -bottom-64"
       />
 
       {/* <Image

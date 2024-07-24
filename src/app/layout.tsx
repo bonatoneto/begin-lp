@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Red_Hat_Display } from "next/font/google";
 import "./globals.css";
 import Header from "./components/header";
 
-const inter = Inter({ subsets: ["latin"], weight: ["100", "200", "300", "600"] });
+const redHatDisplay = Red_Hat_Display({ subsets: ["latin"], weight: ["400", "700"] });
 
 export const metadata: Metadata = {
   title: "Begin",
@@ -17,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body className={`${redHatDisplay.className}`}>
         <Header />
         {children}
       </body>
