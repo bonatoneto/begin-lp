@@ -50,19 +50,8 @@ a:hover .arrow-icon {
   }
 }
 
-.card {
-  transition: flex 0.5s ease-in-out;
-  flex: 1;
-}
-
-.card.expanded {
-  flex: 2;
-}
-
-.snap-x {
-  scroll-snap-type: x mandatory;
-}
-
-.snap-center {
-  scroll-snap-align: center;
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: sideways-right;
+  white-space: nowrap;
 }

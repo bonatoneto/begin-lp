@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <main className="bg-primary">
       <Hero />
-      <ExpandingCards />
+      <Features />
       {/* <PerformanceNumbers />
       <Customers />
       <FAQ />

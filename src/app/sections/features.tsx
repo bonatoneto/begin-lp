@@ -1,106 +1,78 @@
 'use client';
 
-import { useRef, useEffect } from 'react';
+import Image from 'next/image';
+import { useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import GridContainer from '../components/grid';
 
 gsap.registerPlugin(ScrollTrigger);
 
-type CardType = {
-  id: number;
-  title: string;
-  image: string;
-  button: string | null;
-};
-
-const cards: CardType[] = [
+const cards = [
   {
     id: 1,
     title: "O charme das espumas Begin®",
     image: "/assets/hero/red-fruits.png",
-    button: "COMPRAR AGORA"
+    button: "COMPRAR AGORA",
+    description: "Essa é a famosa texturização que faz diferença na experiência visual de cada drink, nossa linha é desenvolvida para deixar seus clientes maravilhados com o sabor inconfundível!"
   },
   {
     id: 2,
     title: "Frutas para Drinks",
     image: "/assets/hero/limao-abacaxi.png",
-    button: null
+    button: null,
+    description: "As frutas frescas são a base perfeita para qualquer drink, garantindo um sabor autêntico e refrescante."
   },
   {
     id: 3,
     title: "Xarope para Drinks",
     image: "/assets/hero/limao.png",
-    button: null
+    button: null,
+    description: "Nossos xaropes são feitos com ingredientes naturais para dar aquele toque especial e único ao seu drink."
   }
 ];
 
-export default function ExpandingCards() {
-  const containerRef = useRef<HTMLDivElement | null>(null);
-  const cardsRef = useRef<(HTMLDivElement | null)[]>([]);
+export default function Features() {
+  const [openIndex, setOpenIndex] = useState<number>(0);
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      cardsRef.current.forEach((card, index) => {
-        if (card) {
-          gsap.fromTo(card, { flex: 1 }, {
-            flex: 1,
-            scrollTrigger: {
-              trigger: card,
-              start: "left center",
-              end: "right center",
-              scrub: true,
-              onEnter: () => expandCard(index),
-              onEnterBack: () => expandCard(index),
-              onLeave: () => collapseCard(index),
-              onLeaveBack: () => collapseCard(index - 1),
-            },
-          });
-        }
-      });
-    }, containerRef);
-
-    return () => ctx.revert();
-  }, []);
-
-  const expandCard = (index: number) => {
-    cardsRef.current.forEach((card, i) => {
-      if (card) {
-        gsap.to(card, { flex: i === index ? 5 : 1, duration: 1 });
-      }
-    });
-  };
-
-  const collapseCard = (index: number) => {
-    if (index < cardsRef.current.length && cardsRef.current[index]) {
-      gsap.to(cardsRef.current[index], { flex: 1, duration: 1 });
-    }
+  const toggleCard = (index: number) => {
+    setOpenIndex(openIndex === index ? 0 : index);
   };
 
   return (
-    <section className="relative min-h-screen bg-pink-100 py-12">
-      <div className="text-center py-12">
-        <h2 className="text-4xl font-bold">Reduza o desperdício de insumos e maximize seus lucros</h2>
-      </div>
-      <div ref={containerRef} className="relative flex w-full max-w-6xl mx-auto space-x-4 overflow-x-auto snap-x snap-mandatory">
-        {cards.map((card, index) => (
-          <div
-            key={card.id}
-            ref={el => cardsRef.current[index] = el}
-            className="card flex-none bg-purple-900 text-white rounded-lg p-6 transition-all duration-300 ease-in-out snap-center"
-          >
-            <div className="flex flex-col justify-between h-full">
-              <div>
-                <h3 className="text-xl font-semibold">{card.id}</h3>
-                <p className="mt-2">{card.title}</p>
+    <section className="relative min-h-screen bg-[#FDEBF3] py-10">
+      <Image
+        src="/assets/features/background.svg"
+        alt="Features background"
+        width={1440}
+        height={700}
+        className="absolute -top-36"
+      />
+      <Image
+        src="/assets/features/background-b.png"
+        alt="Features background"
+        width={1440}
+        height={700}
+        className="absolute -bottom-48"
+      />
+      <GridContainer>
+        <div className='col-span-full flex gap-4 z-20'>
+          {cards.map((card, index) => (
+            <div key={card.id} className={`bg-[#542B3D] h-[720px]  p-4 text-white rounded-lg ${openIndex === index ? 'w-full' : 'w-20'}`}>
+              <div className={`flex flex-col justify-between items-center h-full ${openIndex === index && 'hidden'}`} onClick={() => toggleCard(index)}>
+                <span>0{index + 1}</span>
+                <h2 className="text-xl font-bold vertical-text">{card.title}</h2>
               </div>
-              <img src={card.image} alt={card.title} className="mt-4" />
-              {card.button && (
-                <button className="mt-4 px-4 py-2 bg-green-500 text-white rounded-md">{card.button}</button>
+              {openIndex === index && (
+                <div className="flex">
+                  <span>0{index}</span>
+                  <p className="text-base md:w-2/3">{card.description}</p>
+                </div>
               )}
             </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      </GridContainer>
     </section>
   );
 }
