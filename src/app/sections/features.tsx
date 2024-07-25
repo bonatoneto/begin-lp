@@ -12,22 +12,19 @@ const cards = [
   {
     id: 1,
     title: "O charme das espumas Begin®",
-    image: "/assets/hero/red-fruits.png",
-    button: "COMPRAR AGORA",
-    description: "Essa é a famosa texturização que faz diferença na experiência visual de cada drink, nossa linha é desenvolvida para deixar seus clientes maravilhados com o sabor inconfundível!"
+    image: "/assets/features/morango.png",
+    description: "Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!"
   },
   {
     id: 2,
     title: "Frutas para Drinks",
     image: "/assets/hero/limao-abacaxi.png",
-    button: null,
     description: "As frutas frescas são a base perfeita para qualquer drink, garantindo um sabor autêntico e refrescante."
   },
   {
     id: 3,
     title: "Xarope para Drinks",
     image: "/assets/hero/limao.png",
-    button: null,
     description: "Nossos xaropes são feitos com ingredientes naturais para dar aquele toque especial e único ao seu drink."
   }
 ];
@@ -61,9 +58,18 @@ export default function Features() {
                   <h2 className="text-xl font-bold vertical-text">{card.title}</h2>
                 </div>
                 {openIndex === index && (
-                  <div className="flex">
-                    <span>0{index}</span>
-                    <p className="text-base md:w-2/3">{card.description}</p>
+                  <div className="flex items-center gap-14 h-full p-6 text-[#E9EAEF]">
+                    <span className='text-lg'>0{index + 1}</span>
+                    <div className='flex flex-col max-w-[40%] gap-4'>
+                      <h2 className="text-5xl font-light">{card.title}</h2>
+                      <p>{card.description}</p>
+                      <a className='rounded-[62rem] bg-[#C0C971] py-2 px-6 max-w-max'>
+                        <span className='text-[#252A61] font-black'>COMPRAR AGORA</span>
+                      </a>
+                    </div>
+                    <div className='bg-[#FAD6E6] max-h-[27.5rem] max-w-[27.5rem] rounded-[4rem] z-20'>
+                      <Image src={card.image} width={664} height={664} alt='' className='w-[41.5rem] h-[31.5rem] -mt-[4rem] -ml-6' />
+                    </div>
                   </div>
                 )}
               </div>

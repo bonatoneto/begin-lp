@@ -1,17 +1,15 @@
 import ContactForm from "./sections/contactForm";
-import Customers from "./sections/customers";
-import FAQ from "./sections/faq";
-import ExpandingCards from "./sections/features";
 import Features from "./sections/features";
 import Footer from "./sections/footer";
 import Hero from "./sections/hero";
-import PerformanceNumbers from "./sections/performanceNumbers";
+import Products from "./sections/products";
 
 export default function Home() {
   return (
     <main className="bg-primary">
       <Hero />
       <Features />
+      <Products />
       {/* <PerformanceNumbers />
       <Customers />
       <FAQ />

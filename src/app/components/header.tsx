@@ -22,7 +22,7 @@ export default function Header() {
   };
 
   return (
-    <header id="bg" className="bg-primary col-span-12 sticky top-0 left-0 w-full z-50">
+    <header id="bg" className="bg-primary col-span-12 w-full z-50">
       <GridContainer>
         <div className="col-span-full flex items-center justify-between py-4">
           <Image src="/assets/header/logo.svg" alt="logo Cássia Zonato" width={87.324} height={56.06} onClick={() => smoothScroll('home')} />
