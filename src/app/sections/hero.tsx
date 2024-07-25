@@ -3,13 +3,13 @@ import GridContainer from "../components/grid";
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative min-h-screen pt-28 mb-40 bg-primary">
+    <section id="hero" className="min-h-screen pt-28 mb-40 bg-primary">
       <Image
         src="/assets/hero/background.png"
         alt="Hero background"
         width={1440}
         height={700}
-        className="absolute -bottom-64 left-0 right-0 mx-auto"
+        className="absolute -bottom-80 left-0 right-0 mx-auto max-w-full"
       />
 
       <Image
@@ -17,7 +17,7 @@ export default function Hero() {
         alt="Frutas Vermelhas"
         width={307.338}
         height={628.746}
-        className="absolute top-[27rem] left-0 z-10"
+        className="absolute top-[31rem] left-0 z-10"
       />
 
       <Image
@@ -25,7 +25,7 @@ export default function Hero() {
         alt="Frutas Vermelhas"
         width={307}
         height={400}
-        className="absolute -top-12 right-0 z-20"
+        className="absolute top-10 right-0 z-20"
       />
       <GridContainer className='relative'>
         <Image
@@ -33,7 +33,7 @@ export default function Hero() {
           alt="Limão siciliano"
           width={900}
           height={800}
-          className="absolute top-64 -left-14 z-30"
+          className="absolute top-64 -left-10 z-30"
         />
 
         <Image
@@ -41,9 +41,9 @@ export default function Hero() {
           alt="Limão e Gengibre"
           width={554}
           height={554}
-          className="absolute top-52 -right-28 z-40"
+          className="absolute top-[13rem] -right-28 z-40"
         />
-        <div className='col-span-full flex flex-col items-center gap-8 z-10'>
+        <div className='col-span-full flex flex-col items-center gap-8 z-50'>
           <h1 className='text-8xl text-secondary font-black text-center'>Seu Buteco precisa lucrar com drinks incríveis</h1>
           <p className='text-3xl text-secondary text-center max-w-[75%]'>
             Descubra como reduzir o desperdício e aumentar o sabor dos seus drinks para obter mais lucro com a Begin.
@@ -56,7 +56,7 @@ export default function Hero() {
         </div>
 
       </GridContainer>
-      <div className='flex justify-between items-center rotate-[6.8deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 absolute -bottom-[3rem] w-full z-40 shadow-custom-shadow max-w-[1440px] right-0 left-0 mx-auto'>
+      <div className='flex justify-between items-center rotate-[6.8deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 absolute -bottom-[8rem] w-full z-40 shadow-custom-shadow -right-8 -left-8 mx-auto'>
         <span>
           DRINKS QUE ENCANTAM
         </span>

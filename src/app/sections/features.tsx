@@ -43,7 +43,7 @@ export default function Features() {
         alt="Features background"
         width={1440}
         height={700}
-        className="absolute left-0 right-0 mx-auto"
+        className="absolute left-0 right-0 mx-auto max-w-full"
       />
       <div className='bg-[#FDEBF3] mt-36 py-32 max-w-[1440px] mx-auto'>
         <GridContainer className='gap-y-14'>
@@ -82,7 +82,7 @@ export default function Features() {
         alt="Features background"
         width={1440}
         height={700}
-        className="absolute -bottom-40 left-0 right-0 mx-auto"
+        className="absolute -bottom-40 left-0 right-0 mx-auto  max-w-full"
       />
     </section>
   );
