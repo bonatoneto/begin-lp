@@ -26,7 +26,7 @@ export default function Hero() {
         alt="Frutas Vermelhas"
         width={307.338}
         height={628.746}
-        className="absolute top-[32rem] left-0 z-10 animate-float"
+        className="absolute top-[32rem] left-0 z-10 animate-float will-change-transform"
       />
 
       <Image
@@ -34,7 +34,7 @@ export default function Hero() {
         alt="Frutas Vermelhas"
         width={307}
         height={400}
-        className="absolute top-10 right-0 z-20 animate-float"
+        className="absolute top-10 right-0 z-20 animate-float will-change-transform"
       />
       <div className='relative max-w-[1440px] mx-auto'>
         <Image
@@ -71,22 +71,12 @@ export default function Hero() {
           </div>
         </GridContainer>
         <div className='flex rotate-[6.8deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 absolute -bottom-[32rem] w-full z-40 shadow-custom-shadow right-0 left-0 mx-auto overflow-hidden'>
-          <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12'>
+          <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
             <div className='flex justify-between w-full gap-24 text-3xl'>
               {generateSpans(40)}
             </div>
           </div>
         </div>
-
-        {/* <div className='relative overflow-hidden'>
-          <div className='flex whitespace-nowrap animate-marquee'>
-            <span className="mx-4 p-4 bg-[#E6F5E9] text-[#347043] font-medium shadow-custom-shadow">DRINKS QUE ENCANTAM</span>
-            <span className="mx-4 p-4 bg-[#E6F5E9] text-[#347043] font-medium shadow-custom-shadow">EXPERIÊNCIAS ÚNICAS</span>
-            <span className="mx-4 p-4 bg-[#E6F5E9] text-[#347043] font-medium shadow-custom-shadow">DRINKS QUE ENCANTAM</span>
-            <span className="mx-4 p-4 bg-[#E6F5E9] text-[#347043] font-medium shadow-custom-shadow">ELEVANDO SABORES</span>
-            <span className="mx-4 p-4 bg-[#E6F5E9] text-[#347043] font-medium shadow-custom-shadow">EXPERIÊNCIAS ÚNICAS</span>
-          </div>
-        </div> */}
       </div>
     </section>
   );
