@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+select:focus option {
+  background-color: #000;
+  color: 'text-primary';
+}
+
+select option {
+  background-color: transparent;
+}
+
+.arrow-icon {
+  transition: fill 0.3s ease;
+}
+
+a:hover .arrow-icon {
+  fill: '#003652';
+}
+
+@layer components {
+  .custom-m-w {
+    @apply mx-auto;
+    max-width: 90%;
+
+    @screen sm {
+      max-width: 90%;
+    }
+    @screen md {
+      max-width: 90%;
+    }
+    @screen lg {
+      max-width: 90%;
+    }
+    @screen xl {
+      max-width: 1220px;
+    }
+  }
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: sideways-right;
+  white-space: nowrap;
+}
+
