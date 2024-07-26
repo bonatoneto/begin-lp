@@ -25,7 +25,21 @@ const config: Config = {
       },
       boxShadow: {
         'custom-shadow': '0px 8px 12px 0px rgba(9, 30, 66, 0.15)',
-      }
+      },
+      animation: {
+        'marquee': 'marquee 60s linear infinite',
+        'float': 'float 5s ease-in-out infinite',
+      },
+      keyframes: {
+        marquee: {
+          '0%': { transform: 'translateX(0%)' },
+          '100%': { transform: 'translateX(-600%)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-20px)' },
+        },
+      },
     },
   },
   plugins: [],
