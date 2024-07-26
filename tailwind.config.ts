@@ -13,7 +13,8 @@ const config: Config = {
         secondary: '#252A61',
         'blue-darker': '#1C2844',
         'reg-light': '#FDF2F7',
-        'reg-normal': '#EF7CAF'
+        'reg-normal': '#EF7CAF',
+        'violet-light': '#DEDFE7',
       },
       textColor: {
         primary: '#2E2E2E'

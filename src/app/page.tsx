@@ -1,4 +1,5 @@
 import ContactForm from "./sections/contactForm";
+import Depositions from "./sections/depositions";
 import Features from "./sections/features";
 import Footer from "./sections/footer";
 import Hero from "./sections/hero";
@@ -14,6 +15,7 @@ export default function Home() {
       <Customers />
       <FAQ />
       <ContactForm />  */}
+      <Depositions />
       <ContactForm />
       <Footer />
     </main>
