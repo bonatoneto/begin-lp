@@ -5,6 +5,7 @@ import Image from 'next/image';
 import HamburgerMenu from "./hamburguerMenu";
 import GridContainer from "./grid";
 import { usePathname, useRouter } from 'next/navigation';
+import Button from './button';
 
 export default function Header() {
   const { push } = useRouter();
@@ -22,7 +23,7 @@ export default function Header() {
   };
 
   return (
-    <header id="bg" className="bg-primary col-span-12 w-full z-50">
+    <header id="bg" className="bg-primary col-span-12 sticky top-0 w-full z-[100]">
       <GridContainer>
         <div className="col-span-full flex items-center justify-between py-4">
           <Image src="/assets/header/logo.svg" alt="logo Cássia Zonato" width={87.324} height={56.06} onClick={() => smoothScroll('home')} />
@@ -34,9 +35,7 @@ export default function Header() {
               <li><button onClick={() => smoothScroll('contact')} className="link">CONTATO</button></li>
             </ul>
           </nav>
-            <a className='rounded-[62rem] bg-[#C0C971] py-2 px-6'>
-              <span className='text-[#252A61] font-black'>COMPRAR AGORA</span>
-            </a>
+          <Button href='#contactForm' text="COMPRAR AGORA"  />
           {/* <HamburgerMenu src={srcMenuIcon} /> */}
         </div>
       </GridContainer>

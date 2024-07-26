@@ -5,6 +5,7 @@ import { useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import GridContainer from '../components/grid';
+import Button from '../components/button';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -38,14 +39,14 @@ export default function Features() {
 
   return (
     <section className="relative min-h-screen py-10">
-      <Image
-        src="/assets/features/background.svg"
-        alt="Features background"
-        width={1440}
-        height={700}
-        className="absolute left-0 right-0 mx-auto max-w-full"
-      />
-      <div className='bg-[#FDEBF3] mt-36 py-32 max-w-[1440px] mx-auto'>
+      <div className='bg-[#FDEBF3] mt-36 py-32 max-w-[1440px] mx-auto relative'>
+        <Image
+          src="/assets/features/background.svg"
+          alt="Features background"
+          width={1440}
+          height={700}
+          className="absolute -top-44"
+        />
         <GridContainer className='gap-y-14'>
           <div className='col-span-full z-20 '>
             <h2 className='text-6xl text-secondary font-black text-center'>Reduza o desperdício de insumos e maximize seus lucros</h2>
@@ -63,9 +64,7 @@ export default function Features() {
                     <div className='flex flex-col max-w-[40%] gap-4'>
                       <h2 className="text-5xl font-light">{card.title}</h2>
                       <p>{card.description}</p>
-                      <a className='rounded-[62rem] bg-[#C0C971] py-2 px-6 max-w-max'>
-                        <span className='text-[#252A61] font-black'>COMPRAR AGORA</span>
-                      </a>
+                      <Button href='#contactForm' text="COMPRAR AGORA" />
                     </div>
                     <div className='bg-[#FAD6E6] max-h-[27.5rem] max-w-[27.5rem] rounded-[4rem] z-20'>
                       <Image src={card.image} width={664} height={664} alt='' className='w-[41.5rem] h-[31.5rem] -mt-[4rem] -ml-6' />
@@ -76,14 +75,14 @@ export default function Features() {
             ))}
           </div>
         </GridContainer>
+        <Image
+          src="/assets/features/background-b.png"
+          alt="Features background"
+          width={1440}
+          height={700}
+          className="absolute -bottom-40"
+        />
       </div>
-      <Image
-        src="/assets/features/background-b.png"
-        alt="Features background"
-        width={1440}
-        height={700}
-        className="absolute -bottom-40 left-0 right-0 mx-auto  max-w-full"
-      />
     </section>
   );
 }

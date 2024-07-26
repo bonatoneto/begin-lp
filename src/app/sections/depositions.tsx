@@ -46,7 +46,7 @@ export default function Depositions() {
   }
 
   return (
-    <section className="flex flex-col items-center justify-center bg-[#E9EAEF] relative">
+    <section className="flex flex-col items-center justify-center relative">
       <Image
         src="/assets/depositions/fruit-left.svg"
         alt="Frutas Laranjas"
@@ -61,9 +61,16 @@ export default function Depositions() {
         height={400}
         className="absolute top-[-10rem] right-0 z-20"
       />
-      <div className="w-full max-w-[1440px] bg-[#E9EAEF]">
-        <GridContainer className="flex justify-center flex-col items-center mt-[8rem] mb-[4rem]">
-          <div className="col-span-full max-w-[55rem]">
+      <div className="max-w-[1440px] w-full mx-auto bg-[#E9EAEF] relative">
+        <Image
+          src="/assets/depositions/background-t.png"
+          alt="Depositions background"
+          width={1440}
+          height={700}
+          className="absolute -top-24 mx-auto right-0 left-0 z-0"
+        />
+        <GridContainer className="flex justify-center flex-col items-center pt-[8rem] pb-[4rem] z-20">
+          <div className="col-span-full max-w-[55rem] z-20 mx-auto">
             <p
               className="text-[2rem] leading-[2.8rem] text-secondary font-normal min-h-[270px]"
             >
@@ -96,16 +103,18 @@ export default function Depositions() {
             </div>
           </div>
           <p
-            className="text-center text-violet-light text-[11rem] font-black italic leading-[13.2rem] uppercase leading-trim text-cap"
-          >Depoimentos</p>
+            className="text-center text-violet-light text-[10rem] font-black italic leading-[13.2rem] uppercase leading-trim text-cap z-20"
+          >
+            Depoimentos
+          </p>
         </GridContainer>
-        {/* <Image
-          src="/assets/contact-form/background.svg"
-          alt="Dots"
-          width={12}
-          height={12}
-          className="w-full absolute bottom-[-124px] left-[50px]"
-        /> */}
+        <Image
+          src="/assets/depositions/background-b.png"
+          alt="Depositions background"
+          width={1440}
+          height={700}
+          className="absolute -bottom-24 mx-auto right-0 left-0 max-w-[1440px]"
+        />
       </div>
     </section>
   )
