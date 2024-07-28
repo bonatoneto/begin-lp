@@ -5,7 +5,25 @@ import Image from 'next/image';
 import GridContainer from '../components/grid';
 
 export default function Products() {
-  const [activeTab, setActiveTab] = useState('FRUTAS');
+  const [activeTab, setActiveTab] = useState('XAROPES');
+
+  const XaropeTexts = ["* 750ML rende até 20 drinks com 50ml de fruta", " * 1 litro rende até 30 drinks com 50ml de fruta"];
+  const EspumasTexts = ["* 240 gramas rende até 12 drinks"];
+  const FrutasTexts = ["* 1 litro rende até 20 drinks com 50ml de fruta "];
+
+  const generateSpans = (count: number, texts: string[]) => {
+    const spans = [];
+    let lastText = null;
+    for (let i = 0; i < count; i++) {
+      let nextText = texts[i % texts.length];
+      if (nextText === lastText) {
+        nextText = texts[(i + 1) % texts.length];
+      }
+      spans.push(<span key={i} className='text-[#E9EAEF]'>{nextText.toUpperCase()}</span>);
+      lastText = nextText;
+    }
+    return spans;
+  };
 
   return (
     <section className="pt-28 pb-48">
@@ -30,6 +48,104 @@ export default function Products() {
             <hr className="bg-[#C0C0C0] mx-4 w-[2px] h-6 self-center" />
             <li className={`px-8 py-2 ${activeTab === 'FRUTAS' ? 'text-white bg-[#252A61] rounded-[4rem]' : 'text-gray-500'}`} onClick={() => setActiveTab('FRUTAS')}>FRUTAS</li>
           </ul>
+        </div>
+
+        <div className={`${activeTab === 'XAROPES' ? 'block' : 'hidden'}`}>
+          <GridContainer className="col-span-full mt-20 gap-x-8 gap-y-16">
+            <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/x-limao.png' alt='Xarope Limão Siciliano' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Limão Siciliano<br /> 750 ml</p>
+            </div>
+
+            <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FDEBF3] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/x-frutas-vermelhas.png' alt='Xarope Flutas Vermelhas' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Frutas Vermelhas<br /> 750 ml</p>
+            </div>
+
+            <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#E5EAF6] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/x-limao.png' alt='Xarope Gengibre e Limão' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Gengibre e limão<br /> 750 ml</p>
+            </div>
+
+            <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#E6F5E9] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/x-maca.png' alt='Begin Maça Verde' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Maça Verde<br /> 750 ml</p>
+            </div>
+          </GridContainer>
+
+          <div className='col-span-full bg-[#56BA6F] py-4 overflow-hidden my-14 w-[100vw] '>
+            <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform max-w-full'>
+              <div className='flex justify-between w-full text-xl gap-2'>
+                {generateSpans(100, XaropeTexts)}
+              </div>
+            </div>
+          </div>
+
+          <GridContainer className='col-span-full'>
+            <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FFF8E4] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/x-tangerina.png' alt='Xarope Limão Siciliano' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Tangerina<br /> 750 ml</p>
+            </div>
+          </GridContainer>
+        </div>
+
+        <div className={`${activeTab === 'ESPUMAS' ? 'block' : 'hidden'}`}>
+          <GridContainer className="col-span-full mt-20 gap-x-8 gap-y-16">
+            <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/e-tangerina.png' alt='Xarope Tangerina' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Tangerina<br /> 240g</p>
+            </div>
+
+            <div className='col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#E9EAEF] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/e-blueberry.png' alt='Xarope Blueberry' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Blueberry<br /> 240g</p>
+            </div>
+
+            <div className='col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/e-gengibre.png' alt='Xarope Gengibre' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Gengibre<br /> 240g</p>
+            </div>
+
+            <div className='col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FDEBF3] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/e-morango.png' alt='Begin Morango' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Morango<br /> 1 litro</p>
+            </div>
+          </GridContainer>
+
+          <div className='col-span-full bg-[#56BA6F] py-4 overflow-hidden my-14 w-[100vw] '>
+            <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform max-w-full'>
+              <div className='flex justify-between w-full text-xl gap-2'>
+                {generateSpans(100, EspumasTexts)}
+              </div>
+            </div>
+          </div>
+
+          <GridContainer className='col-span-full'>
+            <div className='col-span-3 flex flex-col items-center justify-center gap-4'>
+              <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] w-[18rem]'>
+                <Image src='/assets/products/e-siciliano.png' alt='Xarope Limão Siciliano' width={683.39} height={512.543} className='absolute bottom-0' />
+              </div>
+              <p className='text-center'>Limão Siciliano<br /> 240g</p>
+            </div>
+          </GridContainer>
         </div>
 
         <div className={`${activeTab === 'FRUTAS' ? 'block' : 'hidden'}`}>
@@ -63,8 +179,12 @@ export default function Products() {
             </div>
           </GridContainer>
 
-          <div className='col-span-full bg-[#56BA6F] py-4 overflow-hidden text-nowrap my-14 max-w-[1440px]'>
-            <span className='text-[#E9EAEF] text-3xl max-w-[1440px]'>* 1 litro rende até 20 drinks com 50ml de fruta * 1 litro rende até 20 drinks com 50ml de fruta * 1 litro rende até 30 drinks com 50ml de fruta</span>
+          <div className='col-span-full bg-[#56BA6F] py-4 overflow-hidden my-14 w-[100vw] '>
+            <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform max-w-full'>
+              <div className='flex justify-between w-full text-xl gap-2'>
+                {generateSpans(100, FrutasTexts)}
+              </div>
+            </div>
           </div>
 
           <GridContainer className='col-span-full'>
@@ -75,7 +195,7 @@ export default function Products() {
               <p className='text-center'>Kiwi para Drinks<br /> 1 litro</p>
             </div>
 
-            <div className='row-2 col-span-3 flex flex-col items-center justify-center gap-4'>
+            <div className='col-span-3 flex flex-col items-center justify-center gap-4'>
               <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] w-[18rem]'>
                 <Image src='/assets/products/tropicais.png' alt='Begin abacaxi' width={683.39} height={512.543} className='absolute bottom-0' />
               </div>
@@ -95,22 +215,6 @@ export default function Products() {
               </div>
               <p className='text-center'>Abacaxi para Drinks <br /> 1 litro</p>
             </div>
-          </GridContainer>
-      </div>
-
-      <div className={`${activeTab === 'ESPUMAS' ? 'block' : 'hidden'}`}>
-          <GridContainer className="col-span-full mt-20 gap-x-8 gap-y-16">
-            {/* Adicione os produtos da categoria Vegetais aqui */}
-            <div>
-
-            </div>
-          </GridContainer>
-        </div>
-
-        <div className={`${activeTab === 'XAROPES' ? 'block' : 'hidden'}`}>
-          <GridContainer className="col-span-full mt-20 gap-x-8 gap-y-16">
-            {/* Adicione os produtos da categoria Outros Produtos aqui */}
-            <div></div>
           </GridContainer>
         </div>
       </div>

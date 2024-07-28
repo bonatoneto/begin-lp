@@ -29,15 +29,20 @@ const config: Config = {
       animation: {
         'marquee': 'marquee 60s linear infinite',
         'float': 'float 5s ease-in-out infinite',
+        'float-horizontal': 'float-horizontal 5s ease-in-out infinite',
       },
       keyframes: {
         marquee: {
           '0%': { transform: 'translateX(0%)' },
-          '100%': { transform: 'translateX(-600%)' },
+          '100%': { transform: 'translateX(-400%)' },
         },
         float: {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-20px)' },
+        },
+        'float-horizontal': {
+          '0%, 100%': { transform: 'translateX(0)' },
+          '50%': { transform: 'translateX(-20px)' },
         },
       },
     },

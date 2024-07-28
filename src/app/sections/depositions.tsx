@@ -46,76 +46,74 @@ export default function Depositions() {
   }
 
   return (
-    <section className="flex flex-col items-center justify-center relative">
+    <section className="flex flex-col items-center justify-center bg-[#E9EAEF] relative">
       <Image
         src="/assets/depositions/fruit-left.svg"
         alt="Frutas Laranjas"
         width={307.338}
         height={628.746}
-        className="absolute top-[6rem] left-0 z-10"
+        className="absolute top-[6rem] left-0 z-10  animate-float will-change-transform"
       />
       <Image
         src="/assets/depositions/fruir-right.svg"
         alt="Frutas Vermelhas"
         width={307}
         height={400}
-        className="absolute top-[-10rem] right-0 z-20"
+        className="absolute top-[-10rem] right-0 z-20 animate-float will-change-transform"
       />
-      <div className="max-w-[1440px] w-full mx-auto bg-[#E9EAEF] relative">
-        <Image
-          src="/assets/depositions/background-t.png"
-          alt="Depositions background"
-          width={1440}
-          height={700}
-          className="absolute -top-24 mx-auto right-0 left-0 z-0"
-        />
-        <GridContainer className="flex justify-center flex-col items-center pt-[8rem] pb-[4rem] z-20">
-          <div className="col-span-full max-w-[55rem] z-20 mx-auto">
-            <p
-              className="text-[2rem] leading-[2.8rem] text-secondary font-normal min-h-[270px]"
-            >
-              {selectedMessage?.message}
-            </p>
-            <p
-              className="mt-[1.5rem] text-[1rem] leading-[1.5rem] text-secondary font-extrabold text-center"
-            >
-              {selectedMessage?.name}
-            </p>
-            <p
-              className="text-[1rem] leading-[1.5rem] text-secondary font-normal text-center"
-            >
-              {selectedMessage?.pub}
-            </p>
-            <div className="flex gap-[0.5rem] justify-center mt-[2.12rem] h-[2rem]">
-              {messages.map((message, index) => message.selected ? (
-                <div
-                  key={index}
-                  className="w-[0.75rem] h-[0.75rem] rounded-full cursor-pointer bg-black"
-                  onClick={() => select(index)}
-                ></div>
-              ) : (
-                <div
-                  key={index}
-                  className="w-[0.75rem] h-[0.75rem] rounded-full cursor-pointer bg-slate-400"
-                  onClick={() => select(index)}
-                ></div>
-              ))}
-            </div>
-          </div>
+      <Image
+        src="/assets/depositions/background-t.png"
+        alt="Depositions background"
+        width={3000}
+        height={700}
+        className="absolute -top-24 2xl:-top-32 z-0"
+      />
+      <GridContainer className="flex justify-center flex-col items-center py-24 z-20">
+        <div className="col-span-full max-w-[55rem] z-20 mx-auto">
           <p
-            className="text-center text-violet-light text-[10rem] font-black italic leading-[13.2rem] uppercase leading-trim text-cap z-20"
+            className="text-[2rem] leading-[2.8rem] text-secondary font-normal min-h-[270px]"
           >
-            Depoimentos
+            {selectedMessage?.message}
           </p>
-        </GridContainer>
-        <Image
-          src="/assets/depositions/background-b.png"
-          alt="Depositions background"
-          width={1440}
-          height={700}
-          className="absolute -bottom-24 mx-auto right-0 left-0 max-w-[1440px]"
-        />
-      </div>
+          <p
+            className="mt-[1.5rem] text-[1rem] leading-[1.5rem] text-secondary font-extrabold text-center"
+          >
+            {selectedMessage?.name}
+          </p>
+          <p
+            className="text-[1rem] leading-[1.5rem] text-secondary font-normal text-center"
+          >
+            {selectedMessage?.pub}
+          </p>
+          <div className="flex gap-[0.5rem] justify-center mt-[2.12rem] h-[2rem]">
+            {messages.map((message, index) => message.selected ? (
+              <div
+                key={index}
+                className="w-[0.75rem] h-[0.75rem] rounded-full cursor-pointer bg-black"
+                onClick={() => select(index)}
+              ></div>
+            ) : (
+              <div
+                key={index}
+                className="w-[0.75rem] h-[0.75rem] rounded-full cursor-pointer bg-slate-400"
+                onClick={() => select(index)}
+              ></div>
+            ))}
+          </div>
+        </div>
+        <p
+          className="text-center text-violet-light text-[10rem] font-black italic leading-[13.2rem] uppercase leading-trim text-cap z-20"
+        >
+          Depoimentos
+        </p>
+      </GridContainer>
+      <Image
+        src="/assets/depositions/background-b.png"
+        alt="Depositions background"
+        width={3000}
+        height={700}
+        className="absolute -bottom-24 xl:top-[49rem]  2xl:-bottom-36"
+      />
     </section>
   )
 }

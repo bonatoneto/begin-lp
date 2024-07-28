@@ -36,21 +36,21 @@ export default function Hero() {
         height={400}
         className="absolute top-10 right-0 z-20 animate-float will-change-transform"
       />
+      <Image
+        src="/assets/hero/background.svg"
+        alt="Hero background"
+        width={1440}
+        height={700}
+        className="absolute top-[28rem] 2xl:top-12 w-full"
+      />
       <div className='relative max-w-[1440px] mx-auto'>
-        <Image
-          src="/assets/hero/background.png"
-          alt="Hero background"
-          width={1440}
-          height={700}
-          className="absolute top-60 left-0 right-0 mx-auto max-w-full"
-        />
         <GridContainer className='relative'>
           <Image
             src="/assets/hero/limao-abacaxi.png"
             alt="Limão siciliano"
             width={900}
             height={800}
-            className="absolute top-64 -left-10 z-30"
+            className="absolute top-64 right-0 lg:-left-10 z-0 animate-float-horizontal will-change-transform"
           />
 
           <Image
@@ -58,7 +58,7 @@ export default function Hero() {
             alt="Limão e Gengibre"
             width={554}
             height={554}
-            className="absolute top-[13rem] -right-28 z-40"
+            className="absolute top-[13rem] -right-28 z-20 animate-float-horizontal will-change-transform hidden lg:block"
           />
           <div className='col-span-full flex flex-col items-center gap-8 z-50'>
             <h1 className='text-8xl text-secondary font-black text-center'>Seu Buteco precisa lucrar com drinks incríveis</h1>
@@ -70,11 +70,11 @@ export default function Hero() {
             </div>
           </div>
         </GridContainer>
-        <div className='flex rotate-[6.8deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 absolute -bottom-[32rem] w-full z-40 shadow-custom-shadow right-0 left-0 mx-auto overflow-hidden'>
-          <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
-            <div className='flex justify-between w-full gap-24 text-3xl'>
-              {generateSpans(40)}
-            </div>
+      </div>
+      <div className='flex rotate-[6.8deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 absolute -bottom-36 w-[101vw] z-[25] shadow-custom-shadow left-1/2 transform -translate-x-1/2 mx-auto overflow-hidden'>
+        <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
+          <div className='flex justify-between w-full gap-24 text-3xl'>
+            {generateSpans(40)}
           </div>
         </div>
       </div>
