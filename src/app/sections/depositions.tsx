@@ -46,7 +46,7 @@ export default function Depositions() {
   }
 
   return (
-    <section className="flex flex-col items-center justify-center bg-[#E9EAEF] relative">
+    <section className="flex flex-col items-center justify-center bg-[#E9EAEF] relative" id="depositions">
       <Image
         src="/assets/depositions/fruit-left.svg"
         alt="Frutas Laranjas"

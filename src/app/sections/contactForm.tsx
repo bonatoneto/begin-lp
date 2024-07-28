@@ -5,7 +5,7 @@ import { TextArea } from "../components/textArea";
 
 const ContactForm = () => {
   return (
-    <section className="mb-20">
+    <section className="mb-20" id="contact">
       <GridContainer>
         <div className="flex justify-center lg:justify-between col-span-full bg-blue-darker rounded-b-[3rem] p-16 pt-[10rem] gap-12">
           <h2
