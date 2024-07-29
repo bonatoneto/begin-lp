@@ -11,6 +11,7 @@ const config: Config = {
       colors: {
         primary: '#F5EDD9',
         secondary: '#252A61',
+        'blue-normal': '#5073C2',
         'blue-darker': '#1C2844',
         'reg-light': '#FDF2F7',
         'reg-normal': '#EF7CAF',
