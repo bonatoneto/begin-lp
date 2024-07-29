@@ -59,7 +59,7 @@ export default function Hero() {
               Descubra como reduzir o desperdício e aumentar o sabor dos seus drinks para obter mais lucro com a Begin.
             </p>
             <div className="flex justify-center mt-6 lg:mt-8">
-              <Button href='#contactForm' text="SAIBA MAIS"  />
+              <Button href='#contact' text="SAIBA MAIS"  />
             </div>
           </div>
           <div className='col-span-full flex justify-center items-center absolute w-full flex-col'>

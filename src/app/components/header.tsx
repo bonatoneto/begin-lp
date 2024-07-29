@@ -32,9 +32,9 @@ export default function Header() {
             <Image src="/assets/header/logo.svg" alt="logo Begin" width={87.324} height={56.06} onClick={() => smoothScroll('home')} />
             <nav>
               <ul className="hidden font-poppins text-secondary lg:flex gap-10 items-center">
-                <li><button onClick={() => smoothScroll('home')} className="hover:font-black">INÍCIO</button></li>
+                <li><button onClick={() => smoothScroll('hero')} className="hover:font-black">INÍCIO</button></li>
                 <li><button onClick={() => smoothScroll('products')} className="hover:font-black">PRODUTOS</button></li>
-                <li><button onClick={() => smoothScroll('feedbacks')} className="hover:font-black">DEPOIMENTOS</button></li>
+                <li><button onClick={() => smoothScroll('depositions')} className="hover:font-black">DEPOIMENTOS</button></li>
                 <li><button onClick={() => smoothScroll('contact')} className="hover:font-black">CONTATO</button></li>
               </ul>
             </nav>

@@ -33,7 +33,7 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
             <li className="pb-4 border-b border-bg-white">
               <a
                 className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
-                title="inicio"
+                title="hero"
                 onClick={isOpenMenu}
               >
                 inicio

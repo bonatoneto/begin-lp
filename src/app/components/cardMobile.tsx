@@ -35,7 +35,7 @@ export const FeatureCardMobile = ({
         />
       </div>
       <div className="flex justify-center">
-        <Button href='#contactForm' text="COMPRAR AGORA" />
+        <Button href='#contact' text="COMPRAR AGORA" />
       </div>
     </div>
   );
