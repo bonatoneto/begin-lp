@@ -41,7 +41,7 @@ export default function Features() {
   };
 
   return (
-    <section className="relative min-h-screen mt-96 2xl:mt-[35rem] py-32">
+    <section className="relative mt-32 lg:mt-96 2xl:mt-[35rem] py-32">
       <Image
         src="/assets/features/background.svg"
         alt="Features background"

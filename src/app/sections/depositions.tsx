@@ -102,7 +102,7 @@ export default function Depositions() {
           </div>
         </div>
         <p
-          className="text-center text-violet-light text-[10rem] font-black italic leading-[13.2rem] uppercase leading-trim text-cap z-20"
+          className="text-center text-violet-light text-6xl lg:text-8xl xl:text-[10rem] font-black italic leading-[13.2rem] uppercase leading-trim text-cap z-20"
         >
           Depoimentos
         </p>

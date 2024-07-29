@@ -7,14 +7,10 @@ import Products from "./sections/products";
 
 export default function Home() {
   return (
-    <main className="bg-primary">
+    <main className="bg-primary overflow-hidden">
       <Hero />
       <Features />
       <Products />
-      {/* <PerformanceNumbers />
-      <Customers />
-      <FAQ />
-      <ContactForm />  */}
       <Depositions />
       <ContactForm />
       <Footer />
