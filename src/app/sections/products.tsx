@@ -26,7 +26,7 @@ export default function Products() {
   };
 
   return (
-    <section className="pt-28 pb-48">
+    <section className="py-48">
       <GridContainer className="">
         <div className='col-span-full flex justify-center items-center flex-col gap-4'>
           <h2 className='text-secondary text-[4rem] leading-[120%] font-bold text-center max-w-[90%]'>
