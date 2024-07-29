@@ -20,13 +20,21 @@ export default function Hero() {
   };
 
   return (
-    <section id="hero" className="min-h-screen pt-28 mb-40 bg-primary">
+    <section id="hero" className="relative min-h-screen pt-10 lg:pt-28 md:mb-40 bg-primary">
       <Image
         src="/assets/hero/red-fruits.png"
         alt="Frutas Vermelhas"
         width={307.338}
         height={628.746}
-        className="absolute top-[32rem] left-0 z-10 animate-float will-change-transform"
+        className="hidden lg:block absolute md:top-[28rem] left-0 z-[26] animate-float will-change-transform"
+      />
+
+      <Image
+        src="/assets/hero/red-fruits.png"
+        alt="Frutas Vermelhas"
+        width={200}
+        height={200}
+        className="md:hidden absolute top-[22rem] left-0 z-20 animate-float will-change-transform"
       />
 
       <Image
@@ -34,49 +42,53 @@ export default function Hero() {
         alt="Frutas Vermelhas"
         width={307}
         height={400}
-        className="absolute top-10 right-0 z-20 animate-float will-change-transform"
+        className="hidden md:block absolute top-0 right-0 z-20 animate-float will-change-transform"
+      />
+      <Image
+        src="/assets/hero/background.svg"
+        alt="Hero background"
+        width={1440}
+        height={700}
+        className="absolute top-[28rem] md:top-[22rem] 2xl:top-32 w-full"
       />
       <div className='relative max-w-[1440px] mx-auto'>
-        <Image
-          src="/assets/hero/background.png"
-          alt="Hero background"
-          width={1440}
-          height={700}
-          className="absolute top-60 left-0 right-0 mx-auto max-w-full"
-        />
         <GridContainer className='relative'>
-          <Image
-            src="/assets/hero/limao-abacaxi.png"
-            alt="Limão siciliano"
-            width={900}
-            height={800}
-            className="absolute top-64 -left-10 z-30"
-          />
-
-          <Image
-            src="/assets/hero/limao.png"
-            alt="Limão e Gengibre"
-            width={554}
-            height={554}
-            className="absolute top-[13rem] -right-28 z-40"
-          />
-          <div className='col-span-full flex flex-col items-center gap-8 z-50'>
-            <h1 className='text-8xl text-secondary font-black text-center'>Seu Buteco precisa lucrar com drinks incríveis</h1>
-            <p className='text-3xl text-secondary text-center max-w-[75%]'>
+          <div className='col-span-full flex flex-col items-start lg:items-center gap-2 lg:gap-8 z-50'>
+            <h1 className='text-5xl md:text-7xl lg:text-8xl text-secondary font-black lg:text-center'>Seu Buteco precisa lucrar com drinks incríveis</h1>
+            <p className='md:text-lg lg:text-3xl text-secondary lg:text-center max-w-[75%]'>
               Descubra como reduzir o desperdício e aumentar o sabor dos seus drinks para obter mais lucro com a Begin.
             </p>
-            <div className="flex justify-center mt-8">
+            <div className="flex justify-center mt-6 lg:mt-8">
               <Button href='#contactForm' text="SAIBA MAIS"  />
             </div>
           </div>
-        </GridContainer>
-        <div className='flex rotate-[6.8deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 absolute -bottom-[32rem] w-full z-40 shadow-custom-shadow right-0 left-0 mx-auto overflow-hidden'>
-          <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
-            <div className='flex justify-between w-full gap-24 text-3xl'>
-              {generateSpans(40)}
+          <div className='col-span-full flex justify-center items-center absolute w-full flex-col'>
+            <div className='flex mt-[23rem] md:mt-72'>
+            <Image
+              src="/assets/hero/limao-abacaxi.png"
+              alt="Limão siciliano"
+              width={900}
+              height={800}
+              className="z-10 animate-float-horizontal will-change-transform ml-28 md:-ml-14 xl:ml-0"
+              />
+
+            <Image
+              src="/assets/hero/limao.png"
+              alt="Limão e Gengibre"
+              width={554}
+              height={554}
+              className="z-10 animate-float-horizontal will-change-transform hidden md:block"
+              />
+            </div>
+            <div className='flex rotate-[5.657deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 -mt-24 lg:-mt-[9rem] w-[101vw] z-[10] shadow-custom-shadow overflow-hidden'>
+              <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
+                <div className='flex justify-between w-full gap-14 md:gap-24 text-xs md:text-3xl'>
+                  {generateSpans(40)}
+                </div>
+              </div>
             </div>
           </div>
-        </div>
+        </GridContainer>
       </div>
     </section>
   );

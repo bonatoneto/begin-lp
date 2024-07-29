@@ -8,7 +8,16 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  /* overflow-x: hidden; */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
 }
 
 select:focus option {
@@ -50,7 +59,7 @@ a:hover .arrow-icon {
 
 .vertical-text {
   writing-mode: vertical-rl;
-  text-orientation: sideways-right;
+  transform: rotate(180deg);
   white-space: nowrap;
 }
 

@@ -1,3 +1,4 @@
+import { plugin } from "postcss";
 import type { Config } from "tailwindcss";
 
 const config: Config = {
@@ -11,13 +12,16 @@ const config: Config = {
       colors: {
         primary: '#F5EDD9',
         secondary: '#252A61',
+        'blue-normal': '#5073C2',
         'blue-darker': '#1C2844',
         'reg-light': '#FDF2F7',
         'reg-normal': '#EF7CAF',
+        'red-darker': '#542B3D',
         'violet-light': '#DEDFE7',
       },
       textColor: {
-        primary: '#2E2E2E'
+        primary: '#2E2E2E',
+        'red-darker': '#542B3D',
       },
       backgroundImage: {
         'custom-gradient': 'linear-gradient(180deg, #000 0%, #06434E 100%)',
@@ -29,15 +33,20 @@ const config: Config = {
       animation: {
         'marquee': 'marquee 60s linear infinite',
         'float': 'float 5s ease-in-out infinite',
+        'float-horizontal': 'float-horizontal 5s ease-in-out infinite',
       },
       keyframes: {
         marquee: {
           '0%': { transform: 'translateX(0%)' },
-          '100%': { transform: 'translateX(-600%)' },
+          '100%': { transform: 'translateX(-400%)' },
         },
         float: {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-20px)' },
+        },
+        'float-horizontal': {
+          '0%, 100%': { transform: 'translateX(0)' },
+          '50%': { transform: 'translateX(-20px)' },
         },
       },
     },
