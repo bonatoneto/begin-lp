@@ -106,6 +106,7 @@ export default function Features() {
                     description={card.description}
                     image={card.mobileImage}
                     index={index}
+                    bgColor={card.backgroundColor}
                   />
                 </li>
               </React.Fragment>
