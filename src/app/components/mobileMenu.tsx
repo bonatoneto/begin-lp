@@ -32,7 +32,7 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
           <ul className="flex flex-col max-w-[80%] gap-8">
             <li className="pb-4 border-b border-bg-white">
               <a
-                className="text-[32px] font-light leading-6 text-white cursor-pointer"
+                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
                 title="inicio"
                 onClick={isOpenMenu}
               >
@@ -41,7 +41,7 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
             </li>
             <li className="pb-4 border-b border-bg-white">
               <a
-                className="text-[32px] font-light leading-6 text-white cursor-pointer"
+                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
                 title="produtos"
                 onClick={() => redirect('products')}
               >
@@ -50,7 +50,7 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
             </li>
             <li className="pb-4 border-b border-bg-white">
               <a
-                className="text-[32px] font-light leading-6 text-white cursor-pointer"
+                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
                 title="depoimentos"
                 onClick={() => redirect('depositions')}
               >
@@ -59,7 +59,7 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
             </li>
             <li className="pb-4">
               <a
-                className="text-[32px] font-light leading-6 text-white cursor-pointer"
+                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
                 title="contato"
                 onClick={() => redirect('contact')}
               >

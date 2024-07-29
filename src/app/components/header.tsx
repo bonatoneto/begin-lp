@@ -26,29 +26,28 @@ export default function Header() {
 
   return (
     <header id="bg" className="bg-primary col-span-12 sticky top-0 w-full z-[100]">
-      {!isOpenMobileMenu && (
+      {!isOpenMobileMenu ? (
         <GridContainer>
           <div className="col-span-full flex items-center justify-between py-4">
-            <Image src="/assets/header/logo.svg" alt="logo Cássia Zonato" width={87.324} height={56.06} onClick={() => smoothScroll('home')} />
+            <Image src="/assets/header/logo.svg" alt="logo Begin" width={87.324} height={56.06} onClick={() => smoothScroll('home')} />
             <nav>
               <ul className="hidden font-poppins text-secondary lg:flex gap-10 items-center">
-                <li><button onClick={() => smoothScroll('home')} className="link">INÍCIO</button></li>
-                <li><button onClick={() => smoothScroll('products')} className="link">PRODUTOS</button></li>
-                <li><button onClick={() => smoothScroll('feedbacks')} className="link">DEPOIMENTOS</button></li>
-                <li><button onClick={() => smoothScroll('contact')} className="link">CONTATO</button></li>
+                <li><button onClick={() => smoothScroll('home')} className="hover:font-black">INÍCIO</button></li>
+                <li><button onClick={() => smoothScroll('products')} className="hover:font-black">PRODUTOS</button></li>
+                <li><button onClick={() => smoothScroll('feedbacks')} className="hover:font-black">DEPOIMENTOS</button></li>
+                <li><button onClick={() => smoothScroll('contact')} className="hover:font-black">CONTATO</button></li>
               </ul>
             </nav>
             <div className="hidden lg:block">
-              <Button href='#contactForm' text="COMPRAR AGORA"  />
+              <Button href='#contact' text="COMPRAR AGORA"  />
             </div>
             <button className="block lg:hidden" onClick={() => setIsOpenMobileMenu(!isOpenMobileMenu)}>
-              <img src="assets/header/menu-hamburger.svg" alt="ícone mobile menu" />
+              <Image src="assets/header/menu-hamburger.svg" width={24} height={16} alt="ícone mobile menu" />
             </button>
           </div>
         </GridContainer>
-      )}
-      {isOpenMobileMenu && (
-        <MobileMenu 
+      ) : (
+        <MobileMenu
           isOpenMenu={() => setIsOpenMobileMenu(!isOpenMobileMenu)}
         />
       )}
