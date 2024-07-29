@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import GridContainer from '../components/grid';
+import Button from '../components/button';
 
 export default function Products() {
   const [activeTab, setActiveTab] = useState('XAROPES');
@@ -26,8 +27,8 @@ export default function Products() {
   };
 
   return (
-    <section className="py-48">
-      <GridContainer className="">
+    <section className="pt-16 md:pt-32 lg:pt-48">
+      <GridContainer>
         <div className='col-span-full flex justify-center items-center flex-col gap-4'>
           <h2 className='text-secondary text-[2.5rem] md:text-[4rem] leading-[120%] font-bold text-start md:text-center max-w-[90%]'>
             Confira nosso portfólio de produtos para o seu bar ou restaurante
@@ -39,7 +40,7 @@ export default function Products() {
         </div>
       </GridContainer>
 
-      <div className="flex flex-col items-center  mt-20 mb-10">
+      <div className="flex flex-col items-center mt-11 mb-11 lg:mt-20 lg:mb-10">
         <div className="rounded-[4rem] bg-[#E9EAEF] p-2 cursor-pointer flex items-center text-xs md:text-base">
           <ul className='flex font-bold'>
             <li className={`px-4 md:px-8 py-2 ${activeTab === 'XAROPES' ? 'text-white bg-[#252A61] rounded-[4rem]' : 'text-gray-500'}`} onClick={() => setActiveTab('XAROPES')}>XAROPES</li>
@@ -216,6 +217,9 @@ export default function Products() {
               <p className='text-center'>Abacaxi para Drinks <br /> 1 litro</p>
             </div>
           </GridContainer>
+        </div>
+        <div className="mt-4 lg:mt-10">
+          <Button text="COMPRAR AGORA" href="#contact" />
         </div>
       </div>
     </section>
