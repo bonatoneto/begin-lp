@@ -1,13 +1,19 @@
 import Image from "next/image";
-import GridContainer from "../components/grid";
 import { InputText } from "../components/inputText";
 import { TextArea } from "../components/textArea";
 
 const ContactForm = () => {
   return (
-    <section className="mb-20" id="contact">
-      <GridContainer>
-        <div className="flex justify-center lg:justify-between col-span-full bg-blue-darker rounded-b-[3rem] p-16 pt-[10rem] gap-12">
+    <section className="mb-10 lg:mb-20" id="contact">
+      <div className="lg:container lg:custom-m-w lg:grid sm:grid-cols-4 md:grid-cols-8 lg:grid-cols-12">
+        <div className="flex justify-center col-span-full bg-blue-darker p-16 gap-12 lg:justify-between lg:rounded-b-[3rem] md:pt-[10rem]">
+          <Image
+            src="/assets/depositions/background-b.png"
+            alt="Depositions background"
+            width={3000}
+            height={700}
+            className="absolute -mt-[70px] md:-mt-[176px] md:left-0"
+          />
           <h2
             className="text-4xl lg:text-5xl hidden lg:block font-bold text-reg-light leading-[139%] max-w-[37rem] tracking-[-0.00119rem]"
           >
@@ -26,11 +32,11 @@ const ContactForm = () => {
             <TextArea placeholder="Mensagem" />
             <button
               type="submit"
-              className="w-full h-8 rounded-2xl pl-5 text-[1.1875rem] font-black text-blue-darker	bg-reg-normal"
+              className="w-full rounded-2xl py-3 text-[1.1875rem] font-black text-blue-darker	bg-reg-normal hover:bg-[#d66791] transition-all ease-in-out"
             >Enviar</button>
           </form>
         </div>
-      </GridContainer>
+      </div>
     </section>
   );
 }
