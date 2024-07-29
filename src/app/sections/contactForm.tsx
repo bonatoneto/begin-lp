@@ -4,7 +4,7 @@ import { TextArea } from "../components/textArea";
 
 const ContactForm = () => {
   return (
-    <section className="mb-10 lg:mb-20" id="contact">
+    <section className="mb-6 md:mb-10 lg:mb-20" id="contact">
       <div className="lg:container lg:custom-m-w lg:grid sm:grid-cols-4 md:grid-cols-8 lg:grid-cols-12">
         <div className="flex justify-center col-span-full bg-blue-darker p-16 gap-12 lg:justify-between lg:rounded-b-[3rem] md:pt-[10rem]">
           <Image
@@ -12,7 +12,7 @@ const ContactForm = () => {
             alt="Depositions background"
             width={3000}
             height={700}
-            className="absolute -mt-[70px] md:-mt-[176px] md:left-0"
+            className="absolute -mt-[70px] md:-mt-[176px] md:left-0 3xl:-mt-[230px]"
           />
           <h2
             className="text-4xl lg:text-5xl hidden lg:block font-bold text-reg-light leading-[139%] max-w-[37rem] tracking-[-0.00119rem]"

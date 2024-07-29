@@ -28,12 +28,12 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
         <h2 className="mb-6 text-5xl font-black leading-[72px] text-white">
           MENU
         </h2>
-        <nav>
-          <ul className="flex flex-col max-w-[80%] gap-8">
+        <nav className="relative z-40">
+          <ul className="flex flex-col max-w-[80%] gap-8 ">
             <li className="pb-4 border-b border-bg-white">
               <a
                 className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
-                title="inicio"
+                title="hero"
                 onClick={isOpenMenu}
               >
                 inicio
@@ -96,17 +96,17 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
         </nav>
       </section>
       <img
-        className="absolute -bottom-6 z-20 animate-float will-change-transform"
+        className="absolute -bottom-6 z-10 animate-float will-change-transform"
         src="/assets/mobile-menu/ilustra_frutas_vermelhas.png"
         alt="ilustração frutas vermelhas"
       />
       <img
-        className="absolute -bottom-6 mx-auto left-[3%] sm:left-1/4 animate-float will-change-transform"
+        className="absolute -bottom-6 mx-auto left-[3%] sm:left-1/4 animate-float will-change-transform z-10"
         src="/assets/mobile-menu/ilustra_kiwi.png"
         alt="ilustração kiwis"
       />
       <img
-        className="absolute -bottom-6 right-0 animate-float will-change-transform"
+        className="absolute -bottom-6 right-0 animate-float will-change-transform z-10"
         src="/assets/mobile-menu/ilustra_abacaxi.png"
         alt="ilustração abacaxis"
       />

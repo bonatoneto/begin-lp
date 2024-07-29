@@ -59,7 +59,7 @@ export default function Hero() {
               Descubra como reduzir o desperdício e aumentar o sabor dos seus drinks para obter mais lucro com a Begin.
             </p>
             <div className="flex justify-center mt-6 lg:mt-8">
-              <Button href='#contactForm' text="SAIBA MAIS"  />
+              <Button href='#contact' text="SAIBA MAIS"  />
             </div>
           </div>
           <div className='col-span-full flex justify-center items-center absolute w-full flex-col'>
@@ -69,7 +69,7 @@ export default function Hero() {
               alt="Limão siciliano"
               width={900}
               height={800}
-              className="z-10 animate-float-horizontal will-change-transform ml-28 md:-ml-14 xl:ml-0"
+              className="z-10 animate-float-horizontal will-change-transform ml-28 lg:-ml-14 xl:ml-0 -mt-10"
               />
 
             <Image
@@ -77,10 +77,10 @@ export default function Hero() {
               alt="Limão e Gengibre"
               width={554}
               height={554}
-              className="z-10 animate-float-horizontal will-change-transform hidden md:block"
+              className="z-10 animate-float-horizontal will-change-transform hidden lg:block"
               />
             </div>
-            <div className='flex rotate-[5.657deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 -mt-24 lg:-mt-[9rem] w-[101vw] z-[10] shadow-custom-shadow overflow-hidden'>
+            <div className='flex rotate-[5.657deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 -mt-24 md:-mt-42 lg:-mt-[11rem] 2xl:-mt-[11rem] w-[101vw] z-[10] shadow-custom-shadow overflow-hidden'>
               <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
                 <div className='flex justify-between w-full gap-14 md:gap-24 text-xs md:text-3xl'>
                   {generateSpans(40)}

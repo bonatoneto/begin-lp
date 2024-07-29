@@ -54,7 +54,7 @@ export default function Features() {
         alt="Features background"
         width={200}
         height={700}
-        className="absolute -top-24 w-full md:-top-44"
+        className="absolute -top-24 w-full md:-top-44 3xl:-top-56"
       />
       <div className='bg-[#FDEBF3] max-w-[1440px] mx-auto relative'>
         <GridContainer className='gap-y-4 lg:gap-y-14'>
@@ -85,7 +85,7 @@ export default function Features() {
                         <div className='flex flex-col max-w-[40%] gap-4'>
                           <h2 className="text-5xl font-light">{card.title}</h2>
                           <p>{card.description}</p>
-                          <Button href='#contactForm' text="COMPRAR AGORA" />
+                          <Button href='#contact' text="COMPRAR AGORA" />
                         </div>
                         <div className='max-h-[27.5rem] max-w-[27.5rem] rounded-[4rem] bg-reg-light z-20'>
                           <Image
@@ -106,6 +106,7 @@ export default function Features() {
                     description={card.description}
                     image={card.mobileImage}
                     index={index}
+                    bgColor={card.backgroundColor}
                   />
                 </li>
               </React.Fragment>
