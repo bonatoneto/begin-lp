@@ -17,7 +17,8 @@ const cards = [
     title: "O charme das espumas Begin®",
     image: "/assets/features/morango.png",
     mobileImage: "/assets/features/morango-mobile.svg",
-    description: "Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!"
+    description: "Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!",
+    backgroundColor: "bg-[#542B3D]"
   },
   {
     id: 2,
@@ -25,7 +26,8 @@ const cards = [
     title: "O frescor inexplicável das frutas Begin®",
     image: "/assets/features/frutas-vermelhas.png",
     mobileImage: "/assets/features/morango-mobile.svg",
-    description: "Selecionados minuciosamente para que seus clientes possam degustar Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!"
+    description: "Selecionados minuciosamente para que seus clientes possam degustar Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!",
+    backgroundColor: "bg-[#6C384F]"
   },
   {
     id: 3,
@@ -33,7 +35,8 @@ const cards = [
     title: "O doce que traz o sabor dos drinks está no xarope Begin® ",
     image: "/assets/features/frutas-vermelhas-garrafa.png",
     mobileImage: "/assets/features/morango-mobile.svg",
-    description: "Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!"
+    description: "Elas que fazem total diferença na experiência e visual de cada drink, nossa linha é diversificada para  deixar seus clientes maravilhados com o sabor indescritível!",
+    backgroundColor: "bg-[#8F4A69]"
   }
 ];
 
@@ -60,15 +63,15 @@ export default function Features() {
               Reduza o desperdício de insumos e maximize seus lucros
             </h2>
           </div>
-          <ul className='max-w-full col-span-full flex gap-1 z-20 overflow-auto hide-scrollbar'>
+          <ul className='max-w-full col-span-full flex gap-4 z-20 overflow-auto hide-scrollbar'>
             {cards.map((card, index) => (
               <React.Fragment key={card.id}>
                 <li>
                   <div
-                    className={`hidden lg:block bg-red-darker h-[720px] p-4 text-white rounded-lg ${openIndex === index ? 'w-full' : 'w-20'}`}
+                    className={`hidden lg:block ${card.backgroundColor} h-[720px] p-4 text-white rounded-lg ${openIndex === index ? 'w-full' : 'w-20'}`}
                   >
                     <div
-                      className={`flex flex-col justify-between items-center h-full ${openIndex === index && 'hidden'}`}
+                      className={`flex flex-col justify-between items-center h-full ${openIndex === index && 'hidden'} cursor-pointer`}
                       onClick={() => toggleCard(index)}
                     >
                       <span>0{index + 1}</span>
