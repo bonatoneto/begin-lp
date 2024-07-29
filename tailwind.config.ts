@@ -1,3 +1,4 @@
+import { plugin } from "postcss";
 import type { Config } from "tailwindcss";
 
 const config: Config = {
@@ -15,10 +16,12 @@ const config: Config = {
         'blue-darker': '#1C2844',
         'reg-light': '#FDF2F7',
         'reg-normal': '#EF7CAF',
+        'red-darker': '#542B3D',
         'violet-light': '#DEDFE7',
       },
       textColor: {
-        primary: '#2E2E2E'
+        primary: '#2E2E2E',
+        'red-darker': '#542B3D',
       },
       backgroundImage: {
         'custom-gradient': 'linear-gradient(180deg, #000 0%, #06434E 100%)',

@@ -1,6 +1,3 @@
-'use client'
-
-import { useState } from 'react';
 import Image from 'next/image';
 
 type ButtonProps = {
@@ -15,7 +12,7 @@ const Button = ({ href, text }: ButtonProps) => {
       <span className='text-[#252A61] font-black'>{text}</span>
       <Image
         src="/assets/hero/arrow-right.png"
-        alt="Arrow Right"
+        alt="ícone seta"
         width={20}
         height={20}
       />
