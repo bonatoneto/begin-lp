@@ -61,7 +61,7 @@ export default function Depositions() {
             alt="Frutas Laranjas"
             width={307.338}
             height={628.746}
-            className="absolute -top-24 -left-28 max-h-[151px] z-10 animate-float will-change-transform md:-top-96 md:-left-0 md:max-h-full"
+            className="absolute -top-24 -left-28 max-h-[151px] z-10 animate-float will-change-transform md:-top-80 md:-left-0 md:max-h-full"
           />
           <Image
             src="/assets/depositions/right-fruits-mobile.svg"
