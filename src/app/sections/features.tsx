@@ -60,7 +60,7 @@ export default function Features() {
               Reduza o desperdício de insumos e maximize seus lucros
             </h2>
           </div>
-          <ul className='max-w-full col-span-full flex gap-4 z-20 overflow-auto hide-scrollbar'>
+          <ul className='max-w-full col-span-full flex gap-1 z-20 overflow-auto hide-scrollbar'>
             {cards.map((card, index) => (
               <React.Fragment key={card.id}>
                 <li>
