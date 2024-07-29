@@ -67,8 +67,8 @@ export default function Features() {
                   <div
                     className={`hidden lg:block bg-red-darker h-[720px] p-4 text-white rounded-lg ${openIndex === index ? 'w-full' : 'w-20'}`}
                   >
-                    <div 
-                      className={`flex flex-col justify-between items-center h-full ${openIndex === index && 'hidden'}`} 
+                    <div
+                      className={`flex flex-col justify-between items-center h-full ${openIndex === index && 'hidden'}`}
                       onClick={() => toggleCard(index)}
                     >
                       <span>0{index + 1}</span>
@@ -86,11 +86,11 @@ export default function Features() {
                         </div>
                         <div className='max-h-[27.5rem] max-w-[27.5rem] rounded-[4rem] bg-reg-light z-20'>
                           <Image
-                            className='w-[41.5rem] h-[31.5rem] -mt-[4rem] -ml-6' 
+                            className='w-[41.5rem] h-[31.5rem] -mt-[4rem] -ml-6'
                             src={card.image}
                             width={664}
                             height={664}
-                            alt='imagem do produto' 
+                            alt='imagem do produto'
                           />
                         </div>
                       </div>

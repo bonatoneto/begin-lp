@@ -69,7 +69,7 @@ export default function Hero() {
               alt="Limão siciliano"
               width={900}
               height={800}
-              className="z-10 animate-float-horizontal will-change-transform ml-28 md:-ml-14 lg:ml-0"
+              className="z-10 animate-float-horizontal will-change-transform ml-28 md:-ml-14 xl:ml-0"
               />
 
             <Image
