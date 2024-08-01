@@ -190,29 +190,29 @@ export default function Products() {
 
           <GridContainer className='col-span-full'>
             <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
-              <div className='bg-[#EEF8F1] rounded-[3relg:h-[15rem] xl:h-[18rem] max-w-[18rem] w-full'>
-                <Image src='/assets/products/kiwi.png' alt='Begin abacaxi' width={683.39} height={512.543} className='absolute bottom-0' />
+              <div className='bg-[#EEF8F1] rounded-[3rem] relative lg:h-[15rem] xl:h-[18rem] max-w-[18rem] w-full'>
+                <Image src='/assets/products/kiwi.png' alt='Kiwi para Drinks' width={683.39} height={512.543} className='absolute bottom-0' />
               </div>
               <p className='text-center'>Kiwi para Drinks<br /> 1 litro</p>
             </div>
 
             <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
               <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] lg:h-[15rem] xl:h-[18rem] max-w-[18rem] w-full'>
-                <Image src='/assets/products/tropicais.png' alt='Begin abacaxi' width={683.39} height={512.543} className='absolute bottom-0' />
+                <Image src='/assets/products/tropicais.png' alt='Frutas Tropicais para Drinks' width={683.39} height={512.543} className='absolute bottom-0' />
               </div>
               <p className='text-center'>Frutas Tropicais para Drinks<br /> 1 litro</p>
             </div>
 
             <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
               <div className='bg-[#FDF2F7] rounded-[3rem] relative h-[18rem] lg:h-[15rem] xl:h-[18rem] max-w-[18rem] w-full'>
-                <Image src='/assets/products/morango.png' alt='Begin abacaxi' width={683.39} height={512.543} className='absolute bottom-0' />
+                <Image src='/assets/products/morango.png' alt='Morango para Drinks' width={683.39} height={512.543} className='absolute bottom-0' />
               </div>
               <p className='text-center'>Morango para Drinks<br /> 1 litro</p>
             </div>
 
             <div className='col-span-2 md:cols-span-4 lg:col-span-3 flex flex-col items-center justify-center gap-4'>
               <div className='bg-[#FFF0C8] rounded-[3rem] relative h-[18rem] lg:h-[15rem] xl:h-[18rem] max-w-[18rem] w-full'>
-                <Image src='/assets/products/maracuja.png' alt='Begin abacaxi' width={683.39} height={512.543} className='absolute bottom-0' />
+                <Image src='/assets/products/maracuja.png' alt='Abacaxi para Drinks' width={683.39} height={512.543} className='absolute bottom-0' />
               </div>
               <p className='text-center'>Abacaxi para Drinks <br /> 1 litro</p>
             </div>
