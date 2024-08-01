@@ -67,7 +67,7 @@ export default function Features() {
         alt="Features background"
         width={200}
         height={700}
-        className="absolute -top-24 w-full md:-top-44"
+        className="absolute -top-24 w-full md:-top-44 3xl:-top-56"
       />
       <div className='bg-[#FDEBF3] max-w-[1440px] mx-auto relative'>
         <GridContainer className='gap-y-4 lg:gap-y-14'>
@@ -121,6 +121,8 @@ export default function Features() {
                 description={card.description}
                 image={card.mobileImage}
                 index={index}
+                bgColor={card.backgroundColor}
+                productBgColor={card.productBackgroundColor}
               />
           </li>
           ))}
