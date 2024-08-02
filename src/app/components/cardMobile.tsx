@@ -7,6 +7,7 @@ type CardProps = {
   image: string;
   index: number
   bgColor: string;
+  productBgColor: string
 };
 
 export const FeatureCardMobile = ({
@@ -14,7 +15,8 @@ export const FeatureCardMobile = ({
   description,
   image,
   index,
-  bgColor
+  bgColor,
+  productBgColor
 }: CardProps) => {
   return (
     <div className={`flex flex-col justify-between w-full h-full min-w-[354px] py-6 px-4 rounded-lg ${bgColor} text-reg-light`}>
@@ -25,7 +27,7 @@ export const FeatureCardMobile = ({
         </div>
         <span>0{index + 1}</span>
       </div>
-      <div className='relative flex justify-center h-[150px] rounded-[22px] mb-4 bg-reg-light z-20'>
+      <div className={`relative flex justify-center h-[150px] rounded-[22px] mb-4 ${productBgColor} z-20`}>
         <Image
           className='absolute bottom-0 max-h-[168px]'
           src={image}

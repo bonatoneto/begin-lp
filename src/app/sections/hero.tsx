@@ -20,7 +20,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="hero" className="relative min-h-screen pt-10 lg:pt-28 md:mb-40 bg-primary">
+    <section id="hero" className="relative min-h-[85vh] sm:min-h-screen pt-10 lg:pt-28 md:mb-40 bg-primary">
       <Image
         src="/assets/hero/red-fruits.png"
         alt="Frutas Vermelhas"
@@ -59,7 +59,7 @@ export default function Hero() {
               Descubra como reduzir o desperdício e aumentar o sabor dos seus drinks para obter mais lucro com a Begin.
             </p>
             <div className="flex justify-center mt-6 lg:mt-8">
-              <Button href='#contact' text="SAIBA MAIS"  />
+              <Button href='#features' text="SAIBA MAIS"  />
             </div>
           </div>
           <div className='col-span-full flex justify-center items-center absolute w-full flex-col'>
