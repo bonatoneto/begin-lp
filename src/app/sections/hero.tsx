@@ -20,7 +20,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="hero" className="relative min-h-[85vh] sm:min-h-screen pt-10 lg:pt-28 md:mb-40 bg-primary">
+    <section id="hero" className="relative min-h-[100vh] sm:min-h-screen pt-10 lg:pt-28 md:mb-40 bg-primary">
       <Image
         src="/assets/hero/red-fruits.png"
         alt="Frutas Vermelhas"
@@ -62,25 +62,25 @@ export default function Hero() {
               <Button href='#features' text="SAIBA MAIS"  />
             </div>
           </div>
-          <div className='col-span-full flex justify-center items-center absolute w-full flex-col'>
-            <div className='flex mt-[23rem] md:mt-72'>
-            <Image
-              src="/assets/hero/limao-abacaxi.png"
-              alt="Limão siciliano"
-              width={900}
-              height={800}
-              className="z-10 animate-float-horizontal will-change-transform ml-28 lg:-ml-14 xl:ml-0 -mt-10"
-              />
+          <div className='col-span-full flex justify-center items-center absolute w-full flex-col z-40'>
+            <div className='flex mt-[23rem] md:mt-[17rem] w-full justify-between'>
+              <Image
+                src="/assets/hero/limao-abacaxi.svg"
+                alt="Limão siciliano"
+                width={462}
+                height={627}
+                className="z-10 animate-float-horizontal will-change-transform ml-28 lg:-ml-14 xl:ml-24 -mt-4 2xl:mt-6"
+                />
 
-            <Image
-              src="/assets/hero/limao.png"
-              alt="Limão e Gengibre"
-              width={554}
-              height={554}
-              className="z-10 animate-float-horizontal will-change-transform hidden lg:block"
-              />
+              <Image
+                src="/assets/hero/limao.png"
+                alt="Limão e Gengibre"
+                width={589.106}
+                height={777.38}
+                className="z-10 animate-float-horizontal will-change-transform hidden lg:block -mr-28 -mt-4 2xl:-mt-8"
+                />
             </div>
-            <div className='flex rotate-[5.657deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 -mt-24 md:-mt-42 lg:-mt-[11rem] 2xl:-mt-[11rem] w-[101vw] z-[10] shadow-custom-shadow overflow-hidden'>
+            <div className='flex rotate-[5.657deg] bg-[#E6F5E9] text-[#347043] font-medium p-4 -mt-24 md:-mt-42 lg:-mt-[9.5rem] 2xl:-mt-[9rem] w-[101vw] z-[10] shadow-custom-shadow overflow-hidden'>
               <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
                 <div className='flex justify-between w-full gap-14 md:gap-24 text-xs md:text-3xl'>
                   {generateSpans(40)}
