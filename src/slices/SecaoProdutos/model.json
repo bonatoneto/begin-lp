@@ -1,0 +1,186 @@
+{
+  "id": "secao_produtos",
+  "type": "SharedSlice",
+  "name": "SecaoProdutos",
+  "description": "SecaoProdutos",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "sectionTitle": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Título da seção",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "heading3"
+          }
+        },
+        "sectionSubtitle": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Subtitulo",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+          }
+        },
+        "productsMenu": {
+          "type": "Group",
+          "config": {
+            "label": "Menu de produtos",
+            "repeat": true,
+            "fields": {
+              "productTypeOption": {
+                "type": "Text",
+                "config": {
+                  "label": "Opção do tipo do produto",
+                  "placeholder": ""
+                }
+              },
+              "marquee": {
+                "type": "Text",
+                "config": {
+                  "label": "Letreiro",
+                  "placeholder": ""
+                }
+              }
+            }
+          }
+        },
+        "syrups": {
+          "type": "Group",
+          "config": {
+            "label": "Xaropes",
+            "repeat": true,
+            "fields": {
+              "image": {
+                "type": "Image",
+                "config": {
+                  "label": "Imagem",
+                  "constraint": {},
+                  "thumbnails": []
+                }
+              },
+              "productName": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Nome",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                }
+              },
+              "productDescription": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Descrição",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                }
+              },
+              "productBackgroundColor": {
+                "type": "Color",
+                "config": {
+                  "label": "Cor de fundo do produto",
+                  "placeholder": ""
+                }
+              }
+            }
+          }
+        },
+        "foams": {
+          "type": "Group",
+          "config": {
+            "label": "Espumas",
+            "repeat": true,
+            "fields": {
+              "image": {
+                "type": "Image",
+                "config": {
+                  "label": "Imagem",
+                  "constraint": {},
+                  "thumbnails": []
+                }
+              },
+              "productName": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Nome",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                }
+              },
+              "productDescription": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Descrição",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                }
+              },
+              "productBackgroundColor": {
+                "type": "Color",
+                "config": {
+                  "label": "Cor de fundo do produto",
+                  "placeholder": ""
+                }
+              }
+            }
+          }
+        },
+        "fruits": {
+          "type": "Group",
+          "config": {
+            "label": "Frutas",
+            "repeat": true,
+            "fields": {
+              "image": {
+                "type": "Image",
+                "config": {
+                  "label": "Imagem",
+                  "constraint": {},
+                  "thumbnails": []
+                }
+              },
+              "productName": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Nome",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                }
+              },
+              "productDescription": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Descrição",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph,preformatted,heading1,heading2,heading3,heading4,heading5,heading6,strong,em,hyperlink,image,embed,list-item,o-list-item,rtl"
+                }
+              },
+              "productBackgroundColor": {
+                "type": "Color",
+                "config": {
+                  "label": "Cor de fundo do produto",
+                  "placeholder": ""
+                }
+              }
+            }
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

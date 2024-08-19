@@ -1,0 +1,28 @@
+{
+  "id": "formulario_contato",
+  "type": "SharedSlice",
+  "name": "FormularioContato",
+  "description": "FormularioContato",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "title": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Título",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "heading3"
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

@@ -8,6 +8,9 @@ node_modules/
 dist/
 .next
 
+# local env files
+.env*.local
+
 # Compiled Java class files
 *.class
 

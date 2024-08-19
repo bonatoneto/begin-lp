@@ -1,0 +1,55 @@
+{
+  "id": "depoimentos",
+  "type": "SharedSlice",
+  "name": "Depoimentos",
+  "description": "Depoimentos",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "depositionsList": {
+          "type": "Group",
+          "config": {
+            "label": "Lista de depoimentos",
+            "repeat": true,
+            "fields": {
+              "deposition": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Depoimento",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph"
+                }
+              },
+              "name": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Nome",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph"
+                }
+              },
+              "pub": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Pub",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph"
+                }
+              }
+            }
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

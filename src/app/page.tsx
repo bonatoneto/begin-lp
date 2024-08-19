@@ -1,19 +1,13 @@
-import ContactForm from "./sections/contactForm";
-import Depositions from "./sections/depositions";
-import Features from "./sections/features";
-import Footer from "./sections/footer";
-import Hero from "./sections/hero";
-import Products from "./sections/products";
+import { SliceZone } from "@prismicio/react";
+import { GetHomepageData } from "./api/services/homepage";
+import { components } from "@/slices";
 
-export default function Home() {
+export default async function Home() {
+  const homepageData = await GetHomepageData();
+
   return (
     <main className="bg-primary overflow-hidden">
-      <Hero />
-      <Features />
-      <Products />
-      <Depositions />
-      <ContactForm />
-      <Footer />
+      <SliceZone slices={homepageData.slices} components={components} />
     </main>
   );
 }

@@ -1,0 +1,45 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"menu": {
+				"__TYPE__": "GroupContentType",
+				"value": [
+					{
+						"__TYPE__": "GroupItemContent",
+						"value": [
+							[
+								"option",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "band",
+									"type": "Text"
+								}
+							],
+							[
+								"link",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "his",
+									"type": "Text"
+								}
+							]
+						]
+					}
+				]
+			},
+			"ctalink": {
+				"__TYPE__": "FieldContent",
+				"value": "gentle",
+				"type": "Text"
+			},
+			"cta": {
+				"__TYPE__": "FieldContent",
+				"value": "run",
+				"type": "Text"
+			}
+		},
+		"items": []
+	}
+]

@@ -1,9 +1,9 @@
 import Image from 'next/image';
-import GridContainer from "../components/grid";
+import GridContainer from "./grid";
 
 export default function Footer() {
   return (
-    <footer className="pt-10">
+    <footer className="pt-10 bg-primary">
       <GridContainer>
         <div className="flex col-span-full justify-between items-center pt-10 pb-32 border-t border-secondary">
           <p className="text-sm text-primary" title="© 2024 Begin. Todos os direitos reservados.">

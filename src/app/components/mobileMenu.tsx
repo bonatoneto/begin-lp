@@ -1,12 +1,15 @@
 /* eslint-disable @next/next/no-img-element */
 'use client'
 import { useRouter } from "next/navigation";
+import { Simplify } from "../../../prismicio-types";
+import { Content } from "@prismicio/client";
 
 type MobileMenuProps = {
   isOpenMenu: () => void;
+  menuData: Simplify<Content.HeaderMenuSliceDefaultPrimary>
 };
 
-export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
+export const MobileMenu = ({ isOpenMenu, menuData }: MobileMenuProps) => {
   const { push } = useRouter();
 
   function redirect(path: string) {
@@ -30,42 +33,21 @@ export const MobileMenu = ({ isOpenMenu }: MobileMenuProps) => {
         </h2>
         <nav className="relative z-40">
           <ul className="flex flex-col max-w-[80%] gap-8 ">
-            <li className="pb-4 border-b border-bg-white">
-              <a
-                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
-                title="hero"
-                onClick={isOpenMenu}
+            {menuData.menu.map((item, index) => (
+              <li
+                key={`${index}-${item.option}`}
+                className="pb-4 border-b border-bg-white"
               >
-                inicio
-              </a>
-            </li>
-            <li className="pb-4 border-b border-bg-white">
-              <a
-                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
-                title="produtos"
-                onClick={() => redirect('products')}
-              >
-                produtos
-              </a>
-            </li>
-            <li className="pb-4 border-b border-bg-white">
-              <a
-                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
-                title="depoimentos"
-                onClick={() => redirect('depositions')}
-              >
-                depoimentos
-              </a>
-            </li>
-            <li className="pb-4">
-              <a
-                className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
-                title="contato"
-                onClick={() => redirect('contact')}
-              >
-                contato
-              </a>
-            </li>
+                <a
+                  href={`#${item.link}` ?? "#"}
+                  className="text-[32px] font-light hover:font-black leading-6 text-white cursor-pointer"
+                  title={item.option ?? ""}
+                  onClick={isOpenMenu}
+                >
+                  {item.option}
+                </a>
+              </li>
+            ))}
           </ul>
           <ul className="flex justify-end items-center gap-4">
             <li>

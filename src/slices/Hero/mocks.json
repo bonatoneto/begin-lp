@@ -1,0 +1,31 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"heroSubtitle": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Voluptate enim minim nostrud voluptate voluptate aliqua consectetur nostrud. Elit velit velit sit cupidatat eiusmod. Ad aliqua sunt ut minim elit aliquip occaecat cupidatat."
+						}
+					}
+				]
+			},
+			"heroTitle": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "heading1",
+						"content": {
+							"text": "Church"
+						}
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]
