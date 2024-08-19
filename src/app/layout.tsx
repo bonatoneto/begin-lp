@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { Inter, Red_Hat_Display } from "next/font/google";
+import { Red_Hat_Display } from "next/font/google";
 import "./globals.css";
-import Header from "./components/header";
+import { SliceZone } from "@prismicio/react";
+import HeaderMenu from "@/slices/HeaderMenu";
+import Footer from "./components/footer";
 
 const redHatDisplay = Red_Hat_Display({ subsets: ["latin"], weight: ["400", "500", "700", "900"] });
 
@@ -15,14 +17,19 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const headerComponent = {
+    header_menu: HeaderMenu,
+  };
+
   return (
     <html lang="en">
       <head>
         <link rel="icon" href="/favicon.ico?v=2" />
       </head>
       <body className={`${redHatDisplay.className}`}>
-        <Header />
+        <SliceZone components={headerComponent} />
         {children}
+        <Footer />
       </body>
     </html>
   );

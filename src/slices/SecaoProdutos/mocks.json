@@ -1,0 +1,273 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"sectionTitle": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "heading3",
+						"content": {
+							"text": "Region"
+						}
+					}
+				]
+			},
+			"sectionSubtitle": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Qui est reprehenderit aliquip incididunt consequat est veniam."
+						}
+					}
+				]
+			},
+			"productsMenu": {
+				"__TYPE__": "GroupContentType",
+				"value": [
+					{
+						"__TYPE__": "GroupItemContent",
+						"value": [
+							[
+								"productTypeOption",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "plus",
+									"type": "Text"
+								}
+							],
+							[
+								"marquee",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "warn",
+									"type": "Text"
+								}
+							]
+						]
+					}
+				]
+			},
+			"syrups": {
+				"__TYPE__": "GroupContentType",
+				"value": [
+					{
+						"__TYPE__": "GroupItemContent",
+						"value": [
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1571126770897-2d612d1f7b89",
+										"width": 3456,
+										"height": 3456
+									},
+									"url": "https://images.unsplash.com/photo-1571126770897-2d612d1f7b89",
+									"width": 3456,
+									"height": 3456,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"credits": null,
+									"alt": null,
+									"__TYPE__": "ImageContent",
+									"thumbnails": {}
+								}
+							],
+							[
+								"productName",
+								{
+									"__TYPE__": "StructuredTextContent",
+									"value": [
+										{
+											"type": "paragraph",
+											"content": {
+												"text": "Minim id Lorem consequat deserunt reprehenderit tempor consectetur elit irure ut. Amet enim quis eu dolor sint ullamco aliqua sint quis."
+											}
+										}
+									]
+								}
+							],
+							[
+								"productDescription",
+								{
+									"__TYPE__": "StructuredTextContent",
+									"value": [
+										{
+											"type": "paragraph",
+											"content": {
+												"text": "Do anim non culpa veniam et aliqua laboris est do est ullamco."
+											}
+										}
+									]
+								}
+							],
+							[
+								"productBackgroundColor",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "#94a834",
+									"type": "Color"
+								}
+							]
+						]
+					}
+				]
+			},
+			"foams": {
+				"__TYPE__": "GroupContentType",
+				"value": [
+					{
+						"__TYPE__": "GroupItemContent",
+						"value": [
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1587613865763-4b8b0d19e8ab",
+										"width": 12288,
+										"height": 16384
+									},
+									"url": "https://images.unsplash.com/photo-1587613865763-4b8b0d19e8ab",
+									"width": 12288,
+									"height": 16384,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"credits": null,
+									"alt": null,
+									"__TYPE__": "ImageContent",
+									"thumbnails": {}
+								}
+							],
+							[
+								"productDescription",
+								{
+									"__TYPE__": "StructuredTextContent",
+									"value": [
+										{
+											"type": "paragraph",
+											"content": {
+												"text": "Consequat magna ipsum reprehenderit mollit proident in ut ut laboris labore culpa consequat. Nulla laborum dolor amet in aliquip deserunt officia consectetur qui reprehenderit minim nisi."
+											}
+										}
+									]
+								}
+							],
+							[
+								"productName",
+								{
+									"__TYPE__": "StructuredTextContent",
+									"value": [
+										{
+											"type": "paragraph",
+											"content": {
+												"text": "Reprehenderit eiusmod id nisi."
+											}
+										}
+									]
+								}
+							],
+							[
+								"productBackgroundColor",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "#f147bf",
+									"type": "Color"
+								}
+							]
+						]
+					}
+				]
+			},
+			"fruits": {
+				"__TYPE__": "GroupContentType",
+				"value": [
+					{
+						"__TYPE__": "GroupItemContent",
+						"value": [
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1593642633279-1796119d5482",
+										"width": 4016,
+										"height": 6016
+									},
+									"url": "https://images.unsplash.com/photo-1593642633279-1796119d5482",
+									"width": 4016,
+									"height": 6016,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"credits": null,
+									"alt": null,
+									"__TYPE__": "ImageContent",
+									"thumbnails": {}
+								}
+							],
+							[
+								"productName",
+								{
+									"__TYPE__": "StructuredTextContent",
+									"value": [
+										{
+											"type": "paragraph",
+											"content": {
+												"text": "Voluptate cillum fugiat cupidatat aliqua do amet magna."
+											}
+										}
+									]
+								}
+							],
+							[
+								"productDescription",
+								{
+									"__TYPE__": "StructuredTextContent",
+									"value": [
+										{
+											"type": "paragraph",
+											"content": {
+												"text": "Aliqua nisi pariatur occaecat deserunt sit amet eu. Laborum reprehenderit deserunt mollit cupidatat."
+											}
+										}
+									]
+								}
+							],
+							[
+								"productBackgroundColor",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "#218228",
+									"type": "Color"
+								}
+							]
+						]
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]

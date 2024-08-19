@@ -1,0 +1,40 @@
+import * as prismic from "@prismicio/client";
+import * as prismicNext from "@prismicio/next";
+import config from "../slicemachine.config.json";
+
+export const repositoryName =
+  process.env.NEXT_PUBLIC_PRISMIC_ENVIRONMENT || config.repositoryName;
+
+/**
+ * {@link https://prismic.io/docs/route-resolver#route-resolver}
+ */
+
+const routes: prismic.ClientConfig["routes"] = [
+  {
+  	type: "homepage",
+  	path: "/",
+  },
+];
+
+/**
+ * @param config 
+ */
+export const createClient = (config: prismicNext.CreateClientConfig = {}) => {
+  const client = prismic.createClient(repositoryName, {
+    routes,
+    accessToken: process.env.PRISMIC_API_KEY,
+    fetchOptions:
+      process.env.NODE_ENV === "production"
+        ? { next: { tags: ["prismic"] }, cache: "force-cache" }
+        : { next: { revalidate: 5 } },
+    ...config,
+  });
+
+  prismicNext.enableAutoPreviews({
+    client,
+    previewData: config.previewData,
+    req: config.req,
+  });
+
+  return client;
+};

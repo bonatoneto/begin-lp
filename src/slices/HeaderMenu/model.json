@@ -1,0 +1,56 @@
+{
+  "id": "header_menu",
+  "type": "SharedSlice",
+  "name": "HeaderMenu",
+  "description": "HeaderMenu",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "menu": {
+          "type": "Group",
+          "config": {
+            "label": "Menu",
+            "repeat": true,
+            "fields": {
+              "option": {
+                "type": "Text",
+                "config": {
+                  "label": "Opção",
+                  "placeholder": ""
+                }
+              },
+              "link": {
+                "type": "Text",
+                "config": {
+                  "label": "Link",
+                  "placeholder": "Exemplo: products"
+                }
+              }
+            }
+          }
+        },
+        "cta": {
+          "type": "Text",
+          "config": {
+            "label": "CTA",
+            "placeholder": ""
+          }
+        },
+        "ctalink": {
+          "type": "Text",
+          "config": {
+            "label": "CTALink",
+            "placeholder": ""
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}

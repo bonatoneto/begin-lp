@@ -1,0 +1,101 @@
+{
+  "id": "cards",
+  "type": "SharedSlice",
+  "name": "Cards",
+  "description": "Cards",
+  "variations": [
+    {
+      "id": "default",
+      "name": "Default",
+      "docURL": "...",
+      "version": "initial",
+      "description": "Default",
+      "imageUrl": "",
+      "primary": {
+        "sectionTitle": {
+          "type": "StructuredText",
+          "config": {
+            "label": "Titulo da seção",
+            "placeholder": "",
+            "allowTargetBlank": true,
+            "multi": "heading2,heading3"
+          }
+        },
+        "cards": {
+          "type": "Group",
+          "config": {
+            "label": "Cards",
+            "repeat": true,
+            "fields": {
+              "cardTitle": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Titulo do card",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "heading3"
+                }
+              },
+              "cardTitleResume": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Titulo do card (resumido)",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "heading3"
+                }
+              },
+              "cardDescription": {
+                "type": "StructuredText",
+                "config": {
+                  "label": "Descrição do card",
+                  "placeholder": "",
+                  "allowTargetBlank": true,
+                  "multi": "paragraph"
+                }
+              },
+              "productImage": {
+                "type": "Image",
+                "config": {
+                  "label": "Imagem do produto",
+                  "constraint": {},
+                  "thumbnails": []
+                }
+              },
+              "productImageMobile": {
+                "type": "Image",
+                "config": {
+                  "label": "Imagem do produto (mobile)",
+                  "constraint": {},
+                  "thumbnails": []
+                }
+              },
+              "cardColor": {
+                "type": "Color",
+                "config": {
+                  "label": "Cor do card",
+                  "placeholder": ""
+                }
+              },
+              "productBackgroundColor": {
+                "type": "Color",
+                "config": {
+                  "label": "Cor de fundo do produto",
+                  "placeholder": ""
+                }
+              },
+              "cta": {
+                "type": "Text",
+                "config": {
+                  "label": "CTA",
+                  "placeholder": ""
+                }
+              }
+            }
+          }
+        }
+      },
+      "items": {}
+    }
+  ]
+}
