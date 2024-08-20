@@ -37,14 +37,14 @@ const Depoimentos = ({ slice }: DepoimentosProps): JSX.Element => {
               alt="Frutas Laranjas"
               width={307.338}
               height={628.746}
-              className="absolute -top-24 -left-28 max-h-[151px] z-10 animate-float will-change-transform md:-top-80 md:-left-0 md:max-h-full"
+              className="absolute -top-36 -left-[5.5rem] max-h-[240px] z-10 animate-float will-change-transform md:-top-80 md:-left-0 md:max-h-full"
             />
             <Image
               src="/assets/depositions/right-fruits-mobile.svg"
               alt="Frutas Vermelhas"
               width={307}
               height={400}
-              className="absolute -right-28 top-24 max-h-[120px] z-20 animate-float will-change-transform md:top-[3.5rem] md:-right-0 md:max-h-full"
+              className="absolute -right-20 top-4 max-h-[260px] z-30 sm:z-20 animate-float will-change-transform md:top-[3.5rem] md:-right-0 md:max-h-full"
             />
           </div>
           <div className="hidden lg:block">
@@ -58,9 +58,9 @@ const Depoimentos = ({ slice }: DepoimentosProps): JSX.Element => {
             <Image
               src="/assets/depositions/fruir-right.svg"
               alt="Frutas Vermelhas"
-              width={307}
-              height={400}
-              className="absolute -top-[270px] right-0 z-20 animate-float will-change-transform"
+              width={565}
+              height={493}
+              className="absolute -top-[480px] right-0 z-20 animate-float will-change-transform"
             />
           </div>
           <GridContainer className="flex justify-center flex-col items-center z-20">
