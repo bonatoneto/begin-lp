@@ -24,7 +24,7 @@ export const FeatureCardMobile = ({
 }: CardProps) => {
   return (
     <div
-      className={`flex flex-col justify-between w-full h-full min-w-[354px] py-6 px-4 rounded-lg text-reg-light`}
+      className={`flex flex-col justify-between w-full h-full min-w-[320px] py-6 px-4 rounded-lg text-reg-light`}
       style={{ backgroundColor: `${bgColor}`}}
     >
       <div className="flex justify-between gap-11">

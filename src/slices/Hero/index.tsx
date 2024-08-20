@@ -45,11 +45,11 @@ const Hero = ({ slice }: HeroProps): JSX.Element => {
         />
 
         <Image
-          src="/assets/hero/red-fruits.png"
+          src="/assets/hero/red-fruits-mobile.png"
           alt="Frutas Vermelhas"
-          width={200}
-          height={200}
-          className="md:hidden absolute top-[38rem] md:top-[36rem] left-0 z-50 animate-float will-change-transform"
+          width={238}
+          height={208}
+          className="md:hidden absolute top-[32rem] md:top-[36rem] left-0 z-50 animate-float will-change-transform"
         />
 
         <Image
@@ -57,7 +57,7 @@ const Hero = ({ slice }: HeroProps): JSX.Element => {
           alt="Frutas Vermelhas"
           width={307}
           height={400}
-          className="hidden md:block absolute top-0 right-0 z-20 animate-float will-change-transform"
+          className="hidden md:block absolute top-0 md:-top-20 right-0 z-20 animate-float will-change-transform"
         />
         <Image
           src="/assets/hero/background.svg"
