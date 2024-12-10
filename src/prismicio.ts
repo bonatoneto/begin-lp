@@ -1,32 +1,33 @@
-import * as prismic from "@prismicio/client";
-import * as prismicNext from "@prismicio/next";
-import config from "../slicemachine.config.json";
+import * as prismic from '@prismicio/client';
+import * as prismicNext from '@prismicio/next';
+import config from '../slicemachine.config.json';
 
 export const repositoryName =
   process.env.NEXT_PUBLIC_PRISMIC_ENVIRONMENT || config.repositoryName;
 
-/**
- * {@link https://prismic.io/docs/route-resolver#route-resolver}
- */
-
-const routes: prismic.ClientConfig["routes"] = [
+const routes: prismic.ClientConfig['routes'] = [
   {
-  	type: "homepage",
-  	path: "/",
+    type: 'homepage',
+    path: '/',
+  },
+  {
+    type: 'blog_post',
+    path: '/blog/:uid',
   },
 ];
 
+export interface CreateClientConfig extends prismicNext.CreateClientConfig {
+  previewData?: any;
+}
+
 /**
- * @param config 
+ * Cria o cliente Prismic configurado para o App Router.
+ * @param config
  */
-export const createClient = (config: prismicNext.CreateClientConfig = {}) => {
+export const createClient = (config: CreateClientConfig = {}) => {
   const client = prismic.createClient(repositoryName, {
     routes,
     accessToken: process.env.PRISMIC_API_KEY,
-    fetchOptions:
-      process.env.NODE_ENV === "production"
-        ? { next: { tags: ["prismic"] }, cache: "force-cache" }
-        : { next: { revalidate: 5 } },
     ...config,
   });
 
