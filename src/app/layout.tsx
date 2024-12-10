@@ -32,8 +32,8 @@ export default function RootLayout({
       <body className={`${redHatDisplay.className}`}>
         <SliceZone components={headerComponent} />
         {children}
-        <PrismicPreview repositoryName={repositoryName} />
         <Footer />
+        <PrismicPreview repositoryName={repositoryName} />
       </body>
     </html>
   );
