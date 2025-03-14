@@ -7,7 +7,7 @@ export default async function Home() {
 
   return (
     <main className="bg-primary overflow-hidden">
-      <SliceZone slices={homepageData.slices} components={components} />
+      <SliceZone slices={homepageData?.slices} components={components} />
     </main>
   );
 }
