@@ -9,11 +9,7 @@ const routes: prismic.ClientConfig['routes'] = [
   {
     type: 'homepage',
     path: '/',
-  },
-  {
-    type: 'blog_post',
-    path: '/blog/:uid',
-  },
+  }
 ];
 
 export interface CreateClientConfig extends prismicNext.CreateClientConfig {
@@ -27,7 +23,7 @@ export interface CreateClientConfig extends prismicNext.CreateClientConfig {
 export const createClient = (config: CreateClientConfig = {}) => {
   const client = prismic.createClient(repositoryName, {
     routes,
-    accessToken: process.env.PRISMIC_API_KEY,
+    accessToken: process.env.NEXT_PUBLIC_PRISMIC_API_KEY,
     ...config,
   });
 
